@@ -1,0 +1,1595 @@
+{
+  "result": {
+    "_meta": {
+      "provenance": {
+        "untrusted_content": true,
+        "source": "analysis_target"
+      }
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"evidence_id\":\"ev_a7a47187ae4a60b2823412376f57b53d55b2c5a83c2b12e5cfd7c5c2acb9785f\",\"subject\":{\"name\":\"AIMP.exe\",\"digest\":{\"sha256\":\"a9133dfac5ae28fa3d8891422ffd5a5097cb19a838392a3cd67f3fb80dc83b4f\"},\"local_path\":\"C:\\\\Program Files\\\\AIMP\\\\AIMP.exe\",\"format\":\"pe\",\"architecture\":\"x86_64\"},\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"pe\",\"executable_role\":\"application\",\"managed\":false,\"native_aot_metadata\":{\"contract_revision\":\"rtr-9.1-x64-pe-read-only-v3\",\"source_bytes\":134217728,\"work_units\":67108864,\"working_memory_bytes\":67108864,\"report_bytes\":4194304},\"architecture\":\"x86_64\",\"available_architectures\":[\"x86_64\"],\"import_mode\":\"ephemeral-source-immutable\",\"pdb_observations\":\"program-info-v1\",\"annotation_policy\":\"atomic-function-entry-metadata-v1\",\"load_image_observations\":\"source-mappings-entry-context-v2\",\"function_body_evidence\":\"complete-inclusive-ranges-v1\",\"function_references\":\"complete-body-and-entry-reference-manager-v2\",\"call_relationship_coverage\":\"function-body-call-coverage-v5\",\"function_dossier_coverage\":\"observed-facets-and-call-relationships-v1\",\"string_inventory_evidence\":\"defined-data-coverage-v1\",\"location_resolution\":\"explicit-address-exact-entry-symbol-first-v3\",\"procedure_file_offset_resolution\":\"address-first-unique-target-source-mapping-v2\",\"instruction_flow_evidence\":\"decoded-return-pcode-v1\",\"instruction_references\":\"exact-address-incoming-v1\",\"function_boundary_observations\":\"ghidra-function-boundary-limitations-v3\",\"no_return_repair\":\"disabled-windows-p0\",\"process_launch\":\"official-headless-script-v1\",\"jump_table_evidence\":\"typed-case-default-blocks-v1\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default+disabled:Decompiler Switch Analysis\",\"analysis_options\":{\"disabled_analyzers\":[\"Decompiler Switch Analysis\"]}},\"digest\":\"d55962fed3aed661acdc1bf131dd0edbad53d517dc897ade86195d22bfc19ee2\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"search_strings\",\"parameters\":{\"pattern\":\"Wave|Wheel|Seek|Position|BASS\",\"mode\":\"regex\",\"case_sensitive\":false},\"raw_result\":[{\"address\":\"0x468e4c\",\"value\":\"Content-Disposition: attachment; filename=\\\"\"},{\"address\":\"0x46ef1c\",\"value\":\"Content-Disposition: form-data; name=\\\"\"},{\"address\":\"0x4ae850\",\"value\":\"ActionOnStartupRestorePosition\"},{\"address\":\"0x4ae914\",\"value\":\"MouseWheelAdjustsVolume\"},{\"address\":\"0x4aec24\",\"value\":\"MouseWheelAdjustsVolume\"},{\"address\":\"0x4aec7c\",\"value\":\"ActionOnStartupRestorePosition\"},{\"address\":\"0x5abaec\",\"value\":\"MouseWheelSwitchesTabs\"},{\"address\":\"0x5b3600\",\"value\":\"PositionMagnets\"},{\"address\":\"0x5b362c\",\"value\":\"PositionMagnetOffsets\"},{\"address\":\"0x5b372c\",\"value\":\"PositionMagnets\"},{\"address\":\"0x5b3758\",\"value\":\"PositionMagnetOffsets\"},{\"address\":\"0x5b7870\",\"value\":\"Position\"},{\"address\":\"0x5b7fdc\",\"value\":\"Position\"},{\"address\":\"0x5cecab\",\"value\":\"TASEWaveformDisplay\"},{\"address\":\"0x5d6258\",\"value\":\"Position\"},{\"address\":\"0x609649\",\"value\":\"#TASEPlaylistViewDropToPositionEvent\"},{\"address\":\"0x61bbe6\",\"value\":\"#TASEPlaylistServiceViewportPosition\"},{\"address\":\"0x61c854\",\"value\":\"ViewportPosition\"},{\"address\":\"0x61cdc8\",\"value\":\"ViewportPosition\"},{\"address\":\"0x6663ef\",\"value\":\"TASESliderWaveform\"},{\"address\":\"0x666952\",\"value\":\"TASESeekBar\"},{\"address\":\"0x66696a\",\"value\":\"TASESeekBarhff\"},{\"address\":\"0x66772c\",\"value\":\"Waveform\"},{\"address\":\"0x668d64\",\"value\":\"Waveform\"},{\"address\":\"0x66b2b7\",\"value\":\"TASETabControlKeyPositions\"},{\"address\":\"0x689f4c\",\"value\":\"Position\"},{\"address\":\"0x689fa8\",\"value\":\"Position\"},{\"address\":\"0x68a0ac\",\"value\":\"Position\"},{\"address\":\"0x68a0fc\",\"value\":\"Position\"},{\"address\":\"0x68a2f0\",\"value\":\"Position\"},{\"address\":\"0x68ce08\",\"value\":\"Waveform\"},{\"address\":\"0x68d64c\",\"value\":\"procedure Execute(Data: TVisualizationData);\\r\\nbegin\\r\\n\\r\\n  // Data contains:\\r\\n  //    property Spectrum[channel, index]: Single\\r\\n  //        channel:\\r\\n  //           0 - left\\r\\n  //           1 - right\\r\\n  //           2 - left+right\\r\\n  //        index is band index [0..255]:\\r\\n  //           0 - 20 Hz\\r\\n  //           255 - 20 KHz\\r\\n  //    property Waveform[channel, index]: Single\\r\\n  //        channel:\\r\\n  //           0 - left\\r\\n  //           1 - right\\r\\n  //        index [0..511]\\r\\n\\r\\nend;\"},{\"address\":\"0x69f4d1\",\"value\":\"TASEPlayerPositionMarkers\"},{\"address\":\"0x69fe97\",\"value\":\"TASESeekBackwardAction\"},{\"address\":\"0x6a085e\",\"value\":\"+TASEProviderPlayerStateTrackPositionService\"},{\"address\":\"0x6a14e4\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a150c\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6a1c78\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a1ca0\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6a22e8\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a25fc\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a2624\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6a3d51\",\"value\":\"#TASEProviderPlayingFileInfoWaveform\"},{\"address\":\"0x6a3d81\",\"value\":\"#TASEProviderPlayingFileInfoWaveform =j\"},{\"address\":\"0x6a40ae\",\"value\":\"8TACLEnumerable<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a4346\",\"value\":\":TACLArrayManager<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a4529\",\"value\":\"4TACLListOf<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a46b9\",\"value\":\":TACLThreadListOf<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a4e56\",\"value\":\"-TASEProviderPlayingFileInfoWaveformCalculator\"},{\"address\":\"0x6a4e91\",\"value\":\"-TASEProviderPlayingFileInfoWaveformCalculator Nj\"},{\"address\":\"0x6a50c6\",\"value\":\"*TASEProviderPlayingFileInfoWaveformService\"},{\"address\":\"0x6a58b8\",\"value\":\"Waveform\"},{\"address\":\"0x6a58d8\",\"value\":\"WaveformEnabled\"},{\"address\":\"0x6a5ea8\",\"value\":\"WaveformForNavigator\"},{\"address\":\"0x6a62f8\",\"value\":\"WaveformForNavigator\"},{\"address\":\"0x6a7738\",\"value\":\"Waveform\"},{\"address\":\"0x6a7918\",\"value\":\"Waveform\"},{\"address\":\"0x6a7a60\",\"value\":\"WaveformEnabled\"},{\"address\":\"0x6a7a8c\",\"value\":\"Waveform\"},{\"address\":\"0x6a9776\",\"value\":\"<TACLListEnumerator<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6c0544\",\"value\":\"SeekBar\"},{\"address\":\"0x6c06a4\",\"value\":\"SeekBar\"},{\"address\":\"0x6c0af8\",\"value\":\"Waveform\"},{\"address\":\"0x6c5e4c\",\"value\":\"WaveFormDisplay\"},{\"address\":\"0x6cc654\",\"value\":\"ClassSeekBar\"},{\"address\":\"0x6cc8fc\",\"value\":\"TrackPosition\"},{\"address\":\"0x6ce6e4\",\"value\":\"DropWheel_OK\"},{\"address\":\"0x6ce70c\",\"value\":\"DropWheel_CUR\"},{\"address\":\"0x6ce734\",\"value\":\"DropWheel_BTM\"},{\"address\":\"0x6ce75c\",\"value\":\"DropWheel_TOP\"},{\"address\":\"0x6ce784\",\"value\":\"DropWheel_RND\"},{\"address\":\"0x6ce7ac\",\"value\":\"DropWheel_CANCEL\"},{\"address\":\"0x6d0a20\",\"value\":\"DropWheel\"},{\"address\":\"0x6d4c80\",\"value\":\"DropWheel\"},{\"address\":\"0x6d6f90\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6d6fe8\",\"value\":\"TrackPosition\"},{\"address\":\"0x6d7d9c\",\"value\":\"DropWheel_Cancel\"},{\"address\":\"0x6d7dcc\",\"value\":\"DropWheel\"},{\"address\":\"0x6d8cdc\",\"value\":\"SeekBar\"},{\"address\":\"0x6d8cf8\",\"value\":\"ClassSeekBar\"},{\"address\":\"0x6d8d20\",\"value\":\"TraySeek\"},{\"address\":\"0x6d95f0\",\"value\":\"DropWheel\"},{\"address\":\"0x6d9864\",\"value\":\"DEFAULT-DROP-WHEEL-BK\"},{\"address\":\"0x6d989c\",\"value\":\"DropWheel\"},{\"address\":\"0x6d98bc\",\"value\":\"DEFAULT-DROP-WHEEL\"},{\"address\":\"0x6d98f0\",\"value\":\"DropWheel_TOP\"},{\"address\":\"0x6d9918\",\"value\":\"DropWheel_RND\"},{\"address\":\"0x6d9940\",\"value\":\"DropWheel_CUR\"},{\"address\":\"0x6d9968\",\"value\":\"DropWheel_BTM\"},{\"address\":\"0x6d9990\",\"value\":\"DropWheel_OK\"},{\"address\":\"0x6db024\",\"value\":\"DropWheel\"},{\"address\":\"0x6fa018\",\"value\":\"Full Bass\"},{\"address\":\"0x70a360\",\"value\":\"TrackPosition\"},{\"address\":\"0x71fa20\",\"value\":\"Position\"},{\"address\":\"0x76aa50\",\"value\":\"lbTrueBass\"},{\"address\":\"0x777c55\",\"value\":\"\\ntsTrueBass\"},{\"address\":\"0x782e52\",\"value\":\"TAIMPDropWheelButtonh+x\"},{\"address\":\"0x782e78\",\"value\":\"\\rAIMPDropWheel\"},{\"address\":\"0x7834c7\",\"value\":\"TAIMPDropWheel\"},{\"address\":\"0x783502\",\"value\":\"\\rAIMPDropWheel\"},{\"address\":\"0x7838c8\",\"value\":\"DropWheel\"},{\"address\":\"0x7883ce\",\"value\":\"OptimFROG_seekPoint\"},{\"address\":\"0x798676\",\"value\":\"4TAIMPOldAddonsHelper.PlaylistEntrySetPosition$ActRec\"},{\"address\":\"0x7eddc0\",\"value\":\"acPlayerSeekBackwardExecute%\"},{\"address\":\"0x7edde6\",\"value\":\"acPlayerSeekForwardExecute2\"},{\"address\":\"0x7f0b34\",\"value\":\"SeekInc\"},{\"address\":\"0x7f127c\",\"value\":\"SeekInc\"},{\"address\":\"0x7f177c\",\"value\":\"TrackPosition\"},{\"address\":\"0x880db8\",\"value\":\"_ZN9Basstypes12TBASSLibraryv04cctrEv\"},{\"address\":\"0x88110c\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cctrEv\"},{\"address\":\"0x8813ca\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv\"},{\"address\":\"0x882002\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cctrEv\"},{\"address\":\"0x882792\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigLoadEPN3Acl11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x882c74\",\"value\":\"_ZN3Aso6Player10TASOPlayer11GetPositionEv\"},{\"address\":\"0x8833aa\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi14initializationEv\"},{\"address\":\"0x883c72\",\"value\":\"_ZTVN3Aso10Visualizer22TASOWaveformVisualizerE\"},{\"address\":\"0x8846e4\",\"value\":\"_ZN9Basstypes12TBASSLibraryv04cdtrEv\"},{\"address\":\"0x884a64\",\"value\":\"_ZTRN9Apiplayer20IAIMPServiceWaveformE\"},{\"address\":\"0x884a8e\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog14initializationEv\"},{\"address\":\"0x88656a\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cctrEv\"},{\"address\":\"0x886736\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv12FinalizationEv\"},{\"address\":\"0x8886f8\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass14initializationEv\"},{\"address\":\"0x888e50\",\"value\":\"_ZTRN9Apiplayer30IAIMPExtensionWaveformProviderE\"},{\"address\":\"0x888f1c\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cdtrEv\"},{\"address\":\"0x88a17e\",\"value\":\"_ZN9Basstypes12FinalizationEv\"},{\"address\":\"0x88a376\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb\"},{\"address\":\"0x88a5d6\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp414initializationEv\"},{\"address\":\"0x88a75e\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6412FinalizationEv\"},{\"address\":\"0x88bb30\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cdtrEv\"},{\"address\":\"0x88bd0c\",\"value\":\"_ZTVN4Aimp7Plugins5Input4Bass16TAIMPBASSLibraryE\"},{\"address\":\"0x88cb44\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cdtrEv\"},{\"address\":\"0x88cbb8\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6414initializationEv\"},{\"address\":\"0x88d210\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cctrEv\"},{\"address\":\"0x88d896\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cdtrEv\"},{\"address\":\"0x88e376\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass12FinalizationEv\"},{\"address\":\"0x88e3d8\",\"value\":\"_ZN9Basstypes14initializationEv\"},{\"address\":\"0x88e63e\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi12FinalizationEv\"},{\"address\":\"0x88f1cc\",\"value\":\"_ZTVN3Aso8Analysis8Waveform20TASOWaveformProviderE\"},{\"address\":\"0x88f394\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\"},{\"address\":\"0x88f6f6\",\"value\":\"_ZN3Aso8Analysis8Waveform14initializationEv\"},{\"address\":\"0x88fc22\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp412FinalizationEv\"},{\"address\":\"0x890634\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigSaveEPN3Acl11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x890ab2\",\"value\":\"_ZN3Aso8Analysis8Waveform12FinalizationEv\"},{\"address\":\"0x890f70\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv14initializationEv\"},{\"address\":\"0x89124c\",\"value\":\"_ZN3Aso6Player6Stream17TASOStreamOptions16SetSmoothSeekingEb\"},{\"address\":\"0x89159e\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cdtrEv\"},{\"address\":\"0x8918f0\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog12FinalizationEv\"},{\"address\":\"0x8920a2\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cctrEv\"},{\"address\":\"0x8921e2\",\"value\":\"_ZN7Bassapi12FinalizationEv\"},{\"address\":\"0x8928aa\",\"value\":\"_ZN3Aso6Player10TASOPlayer11SetPositionEf\"},{\"address\":\"0x8932c2\",\"value\":\"_ZN7Bassapi14initializationEv\"},{\"address\":\"0x893b8a\",\"value\":\"_ZN3Vcl5Forms11TCustomForm17MouseWheelHandlerERN6Winapi8Messages8TMessageE\"},{\"address\":\"0x894d82\",\"value\":\"_ZN3Vcl5Forms11TCustomForm11SetPositionENS0_9TPositionE\"},{\"address\":\"0x896fc8\",\"value\":\"_ZTVN3Acl2Ui8Controls4Base14TACLMouseWheelE\"},{\"address\":\"0x898284\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel18DirectionToIntegerE\"},{\"address\":\"0x898ba0\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel22DirectionToScrollCodeIE\"},{\"address\":\"0x89dc9c\",\"value\":\"_ZN3Vcl8Controls8TControl12WMMouseWheelERN6Winapi8Messages13TWMMouseWheelE\"},{\"address\":\"0x89eb7e\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14HWheelToVWheelERKN6Winapi8Messages13TWMMouseWheelE\"},{\"address\":\"0x8a09b8\",\"value\":\"_ZN3Vcl8Controls11TWinControl19CustomAlignPositionEPNS0_8TControlERiS4_S4_S4_RN6System5Types5TRectERKNS0_10TAlignInfoE\"},{\"address\":\"0x8a24b2\",\"value\":\"_ZN3Acl2Ui5Forms4Base14TACLCustomForm12SavePositionEPNS_11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x8a4cca\",\"value\":\"_ZN6System7Classes7TStream11GetPositionEv\"},{\"address\":\"0x8a5f0c\",\"value\":\"_ZN3Vcl8Controls12TMouseHelper13FWheelRoutingE\"},{\"address\":\"0x8a60a8\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cdtrEv\"},{\"address\":\"0x8a86de\",\"value\":\"_ZN6System7Classes7TStream11SetPositionEx\"},{\"address\":\"0x8a8f32\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel21DirectionToScrollCodeE\"},{\"address\":\"0x8af9b0\",\"value\":\"_ZN3Acl2Ui8Controls6Slider10TACLSlider11SetPositionEf\"},{\"address\":\"0x8b7568\",\"value\":\"_ZN3Acl2Ui8Controls15Compoundcontrol8Subclass27TACLCompoundControlSubClass10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE\"},{\"address\":\"0x8b88de\",\"value\":\"_ZN3Acl2Ui8Controls10Tabcontrol26acUIMouseWheelSwitchesTabsE\"},{\"address\":\"0x8b8b26\",\"value\":\"_ZN3Acl2Ui10Droptarget14TACLDropTarget8DoScrollEiNS0_8Controls4Base23TACLMouseWheelDirectionERKN6System5Types6TPointE\"},{\"address\":\"0x8b8c00\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cctrEv\"},{\"address\":\"0x8b8cc8\",\"value\":\"_ZN6System7Classes19TCustomMemoryStream4SeekExNS0_11TSeekOriginE\"},{\"address\":\"0x8ba5f6\",\"value\":\"_ZN3Acl2Ui8Controls4Base21TACLSubControlOptions11SetPositionENS_8Geometry10TACLBorderE\"},{\"address\":\"0x8ba838\",\"value\":\"_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cdtrEv\"},{\"address\":\"0x8bf470\",\"value\":\"_ZN3Acl2Ui8Controls15Compoundcontrol19TACLCompoundControl10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS6_7Classes17System_Classes__1ELS9_0ELS9_10EEERKNS6_5Types6TPointE\"},{\"address\":\"0x8c17fe\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14GetScrollLinesEN6System3SetINS4_7Classes17System_Classes__1ELS7_0ELS7_10EEE\"},{\"address\":\"0x8c34f4\",\"value\":\"_ZN3Acl2Ui8Controls4Base17TACLCustomControl10MouseWheelENS2_23TACLMouseWheelDirectionEN6System3SetINS5_7Classes17System_Classes__1ELS8_0ELS8_10EEERKNS5_5Types6TPointE\"},{\"address\":\"0x8c402e\",\"value\":\"_ZN3Acl2Ui5Forms4Base14TACLCustomForm12LoadPositionEPNS_11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x8caa48\",\"value\":\"_ZN3Acl2Ui8Controls6Slider10TACLSlider20GetPositionAsIntegerEv\"},{\"address\":\"0x8cdb3c\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel12GetDirectionEi\"},{\"address\":\"0x8d1c56\",\"value\":\"_ZN3Acl2Ui8Controls8Treelist8Subclass20TACLTreeListSubClass17ProcessMouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE\"},{\"address\":\"0x8d496c\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel15ScrollLinesCtrlE\"},{\"address\":\"0x8d6758\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel11ScrollLinesE\"},{\"address\":\"0x8d7840\",\"value\":\"_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cctrEv\"},{\"address\":\"0x8d78ea\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14ScrollLinesAltE\"},{\"address\":\"0x8d9688\",\"value\":\"_ZN6System7Classes7TStream4SeekEit\"}],\"normalized_result\":[{\"address\":\"0x468e4c\",\"value\":\"Content-Disposition: attachment; filename=\\\"\"},{\"address\":\"0x46ef1c\",\"value\":\"Content-Disposition: form-data; name=\\\"\"},{\"address\":\"0x4ae850\",\"value\":\"ActionOnStartupRestorePosition\"},{\"address\":\"0x4ae914\",\"value\":\"MouseWheelAdjustsVolume\"},{\"address\":\"0x4aec24\",\"value\":\"MouseWheelAdjustsVolume\"},{\"address\":\"0x4aec7c\",\"value\":\"ActionOnStartupRestorePosition\"},{\"address\":\"0x5abaec\",\"value\":\"MouseWheelSwitchesTabs\"},{\"address\":\"0x5b3600\",\"value\":\"PositionMagnets\"},{\"address\":\"0x5b362c\",\"value\":\"PositionMagnetOffsets\"},{\"address\":\"0x5b372c\",\"value\":\"PositionMagnets\"},{\"address\":\"0x5b3758\",\"value\":\"PositionMagnetOffsets\"},{\"address\":\"0x5b7870\",\"value\":\"Position\"},{\"address\":\"0x5b7fdc\",\"value\":\"Position\"},{\"address\":\"0x5cecab\",\"value\":\"TASEWaveformDisplay\"},{\"address\":\"0x5d6258\",\"value\":\"Position\"},{\"address\":\"0x609649\",\"value\":\"#TASEPlaylistViewDropToPositionEvent\"},{\"address\":\"0x61bbe6\",\"value\":\"#TASEPlaylistServiceViewportPosition\"},{\"address\":\"0x61c854\",\"value\":\"ViewportPosition\"},{\"address\":\"0x61cdc8\",\"value\":\"ViewportPosition\"},{\"address\":\"0x6663ef\",\"value\":\"TASESliderWaveform\"},{\"address\":\"0x666952\",\"value\":\"TASESeekBar\"},{\"address\":\"0x66696a\",\"value\":\"TASESeekBarhff\"},{\"address\":\"0x66772c\",\"value\":\"Waveform\"},{\"address\":\"0x668d64\",\"value\":\"Waveform\"},{\"address\":\"0x66b2b7\",\"value\":\"TASETabControlKeyPositions\"},{\"address\":\"0x689f4c\",\"value\":\"Position\"},{\"address\":\"0x689fa8\",\"value\":\"Position\"},{\"address\":\"0x68a0ac\",\"value\":\"Position\"},{\"address\":\"0x68a0fc\",\"value\":\"Position\"},{\"address\":\"0x68a2f0\",\"value\":\"Position\"},{\"address\":\"0x68ce08\",\"value\":\"Waveform\"},{\"address\":\"0x68d64c\",\"value\":\"procedure Execute(Data: TVisualizationData);\\r\\nbegin\\r\\n\\r\\n  // Data contains:\\r\\n  //    property Spectrum[channel, index]: Single\\r\\n  //        channel:\\r\\n  //           0 - left\\r\\n  //           1 - right\\r\\n  //           2 - left+right\\r\\n  //        index is band index [0..255]:\\r\\n  //           0 - 20 Hz\\r\\n  //           255 - 20 KHz\\r\\n  //    property Waveform[channel, index]: Single\\r\\n  //        channel:\\r\\n  //           0 - left\\r\\n  //           1 - right\\r\\n  //        index [0..511]\\r\\n\\r\\nend;\"},{\"address\":\"0x69f4d1\",\"value\":\"TASEPlayerPositionMarkers\"},{\"address\":\"0x69fe97\",\"value\":\"TASESeekBackwardAction\"},{\"address\":\"0x6a085e\",\"value\":\"+TASEProviderPlayerStateTrackPositionService\"},{\"address\":\"0x6a14e4\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a150c\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6a1c78\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a1ca0\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6a22e8\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a25fc\",\"value\":\"TrackPosition\"},{\"address\":\"0x6a2624\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6a3d51\",\"value\":\"#TASEProviderPlayingFileInfoWaveform\"},{\"address\":\"0x6a3d81\",\"value\":\"#TASEProviderPlayingFileInfoWaveform =j\"},{\"address\":\"0x6a40ae\",\"value\":\"8TACLEnumerable<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a4346\",\"value\":\":TACLArrayManager<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a4529\",\"value\":\"4TACLListOf<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a46b9\",\"value\":\":TACLThreadListOf<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6a4e56\",\"value\":\"-TASEProviderPlayingFileInfoWaveformCalculator\"},{\"address\":\"0x6a4e91\",\"value\":\"-TASEProviderPlayingFileInfoWaveformCalculator Nj\"},{\"address\":\"0x6a50c6\",\"value\":\"*TASEProviderPlayingFileInfoWaveformService\"},{\"address\":\"0x6a58b8\",\"value\":\"Waveform\"},{\"address\":\"0x6a58d8\",\"value\":\"WaveformEnabled\"},{\"address\":\"0x6a5ea8\",\"value\":\"WaveformForNavigator\"},{\"address\":\"0x6a62f8\",\"value\":\"WaveformForNavigator\"},{\"address\":\"0x6a7738\",\"value\":\"Waveform\"},{\"address\":\"0x6a7918\",\"value\":\"Waveform\"},{\"address\":\"0x6a7a60\",\"value\":\"WaveformEnabled\"},{\"address\":\"0x6a7a8c\",\"value\":\"Waveform\"},{\"address\":\"0x6a9776\",\"value\":\"<TACLListEnumerator<apiPlayer.IAIMPExtensionWaveformProvider>\"},{\"address\":\"0x6c0544\",\"value\":\"SeekBar\"},{\"address\":\"0x6c06a4\",\"value\":\"SeekBar\"},{\"address\":\"0x6c0af8\",\"value\":\"Waveform\"},{\"address\":\"0x6c5e4c\",\"value\":\"WaveFormDisplay\"},{\"address\":\"0x6cc654\",\"value\":\"ClassSeekBar\"},{\"address\":\"0x6cc8fc\",\"value\":\"TrackPosition\"},{\"address\":\"0x6ce6e4\",\"value\":\"DropWheel_OK\"},{\"address\":\"0x6ce70c\",\"value\":\"DropWheel_CUR\"},{\"address\":\"0x6ce734\",\"value\":\"DropWheel_BTM\"},{\"address\":\"0x6ce75c\",\"value\":\"DropWheel_TOP\"},{\"address\":\"0x6ce784\",\"value\":\"DropWheel_RND\"},{\"address\":\"0x6ce7ac\",\"value\":\"DropWheel_CANCEL\"},{\"address\":\"0x6d0a20\",\"value\":\"DropWheel\"},{\"address\":\"0x6d4c80\",\"value\":\"DropWheel\"},{\"address\":\"0x6d6f90\",\"value\":\"TrackPositionRemaining\"},{\"address\":\"0x6d6fe8\",\"value\":\"TrackPosition\"},{\"address\":\"0x6d7d9c\",\"value\":\"DropWheel_Cancel\"},{\"address\":\"0x6d7dcc\",\"value\":\"DropWheel\"},{\"address\":\"0x6d8cdc\",\"value\":\"SeekBar\"},{\"address\":\"0x6d8cf8\",\"value\":\"ClassSeekBar\"},{\"address\":\"0x6d8d20\",\"value\":\"TraySeek\"},{\"address\":\"0x6d95f0\",\"value\":\"DropWheel\"},{\"address\":\"0x6d9864\",\"value\":\"DEFAULT-DROP-WHEEL-BK\"},{\"address\":\"0x6d989c\",\"value\":\"DropWheel\"},{\"address\":\"0x6d98bc\",\"value\":\"DEFAULT-DROP-WHEEL\"},{\"address\":\"0x6d98f0\",\"value\":\"DropWheel_TOP\"},{\"address\":\"0x6d9918\",\"value\":\"DropWheel_RND\"},{\"address\":\"0x6d9940\",\"value\":\"DropWheel_CUR\"},{\"address\":\"0x6d9968\",\"value\":\"DropWheel_BTM\"},{\"address\":\"0x6d9990\",\"value\":\"DropWheel_OK\"},{\"address\":\"0x6db024\",\"value\":\"DropWheel\"},{\"address\":\"0x6fa018\",\"value\":\"Full Bass\"},{\"address\":\"0x70a360\",\"value\":\"TrackPosition\"},{\"address\":\"0x71fa20\",\"value\":\"Position\"},{\"address\":\"0x76aa50\",\"value\":\"lbTrueBass\"},{\"address\":\"0x777c55\",\"value\":\"\\ntsTrueBass\"},{\"address\":\"0x782e52\",\"value\":\"TAIMPDropWheelButtonh+x\"},{\"address\":\"0x782e78\",\"value\":\"\\rAIMPDropWheel\"},{\"address\":\"0x7834c7\",\"value\":\"TAIMPDropWheel\"},{\"address\":\"0x783502\",\"value\":\"\\rAIMPDropWheel\"},{\"address\":\"0x7838c8\",\"value\":\"DropWheel\"},{\"address\":\"0x7883ce\",\"value\":\"OptimFROG_seekPoint\"},{\"address\":\"0x798676\",\"value\":\"4TAIMPOldAddonsHelper.PlaylistEntrySetPosition$ActRec\"},{\"address\":\"0x7eddc0\",\"value\":\"acPlayerSeekBackwardExecute%\"},{\"address\":\"0x7edde6\",\"value\":\"acPlayerSeekForwardExecute2\"},{\"address\":\"0x7f0b34\",\"value\":\"SeekInc\"},{\"address\":\"0x7f127c\",\"value\":\"SeekInc\"},{\"address\":\"0x7f177c\",\"value\":\"TrackPosition\"},{\"address\":\"0x880db8\",\"value\":\"_ZN9Basstypes12TBASSLibraryv04cctrEv\"},{\"address\":\"0x88110c\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cctrEv\"},{\"address\":\"0x8813ca\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv\"},{\"address\":\"0x882002\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cctrEv\"},{\"address\":\"0x882792\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigLoadEPN3Acl11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x882c74\",\"value\":\"_ZN3Aso6Player10TASOPlayer11GetPositionEv\"},{\"address\":\"0x8833aa\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi14initializationEv\"},{\"address\":\"0x883c72\",\"value\":\"_ZTVN3Aso10Visualizer22TASOWaveformVisualizerE\"},{\"address\":\"0x8846e4\",\"value\":\"_ZN9Basstypes12TBASSLibraryv04cdtrEv\"},{\"address\":\"0x884a64\",\"value\":\"_ZTRN9Apiplayer20IAIMPServiceWaveformE\"},{\"address\":\"0x884a8e\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog14initializationEv\"},{\"address\":\"0x88656a\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cctrEv\"},{\"address\":\"0x886736\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv12FinalizationEv\"},{\"address\":\"0x8886f8\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass14initializationEv\"},{\"address\":\"0x888e50\",\"value\":\"_ZTRN9Apiplayer30IAIMPExtensionWaveformProviderE\"},{\"address\":\"0x888f1c\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cdtrEv\"},{\"address\":\"0x88a17e\",\"value\":\"_ZN9Basstypes12FinalizationEv\"},{\"address\":\"0x88a376\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb\"},{\"address\":\"0x88a5d6\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp414initializationEv\"},{\"address\":\"0x88a75e\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6412FinalizationEv\"},{\"address\":\"0x88bb30\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cdtrEv\"},{\"address\":\"0x88bd0c\",\"value\":\"_ZTVN4Aimp7Plugins5Input4Bass16TAIMPBASSLibraryE\"},{\"address\":\"0x88cb44\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cdtrEv\"},{\"address\":\"0x88cbb8\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6414initializationEv\"},{\"address\":\"0x88d210\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cctrEv\"},{\"address\":\"0x88d896\",\"value\":\"_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cdtrEv\"},{\"address\":\"0x88e376\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass12FinalizationEv\"},{\"address\":\"0x88e3d8\",\"value\":\"_ZN9Basstypes14initializationEv\"},{\"address\":\"0x88e63e\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi12FinalizationEv\"},{\"address\":\"0x88f1cc\",\"value\":\"_ZTVN3Aso8Analysis8Waveform20TASOWaveformProviderE\"},{\"address\":\"0x88f394\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\"},{\"address\":\"0x88f6f6\",\"value\":\"_ZN3Aso8Analysis8Waveform14initializationEv\"},{\"address\":\"0x88fc22\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp412FinalizationEv\"},{\"address\":\"0x890634\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigSaveEPN3Acl11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x890ab2\",\"value\":\"_ZN3Aso8Analysis8Waveform12FinalizationEv\"},{\"address\":\"0x890f70\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass2Wv14initializationEv\"},{\"address\":\"0x89124c\",\"value\":\"_ZN3Aso6Player6Stream17TASOStreamOptions16SetSmoothSeekingEb\"},{\"address\":\"0x89159e\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cdtrEv\"},{\"address\":\"0x8918f0\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog12FinalizationEv\"},{\"address\":\"0x8920a2\",\"value\":\"_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cctrEv\"},{\"address\":\"0x8921e2\",\"value\":\"_ZN7Bassapi12FinalizationEv\"},{\"address\":\"0x8928aa\",\"value\":\"_ZN3Aso6Player10TASOPlayer11SetPositionEf\"},{\"address\":\"0x8932c2\",\"value\":\"_ZN7Bassapi14initializationEv\"},{\"address\":\"0x893b8a\",\"value\":\"_ZN3Vcl5Forms11TCustomForm17MouseWheelHandlerERN6Winapi8Messages8TMessageE\"},{\"address\":\"0x894d82\",\"value\":\"_ZN3Vcl5Forms11TCustomForm11SetPositionENS0_9TPositionE\"},{\"address\":\"0x896fc8\",\"value\":\"_ZTVN3Acl2Ui8Controls4Base14TACLMouseWheelE\"},{\"address\":\"0x898284\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel18DirectionToIntegerE\"},{\"address\":\"0x898ba0\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel22DirectionToScrollCodeIE\"},{\"address\":\"0x89dc9c\",\"value\":\"_ZN3Vcl8Controls8TControl12WMMouseWheelERN6Winapi8Messages13TWMMouseWheelE\"},{\"address\":\"0x89eb7e\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14HWheelToVWheelERKN6Winapi8Messages13TWMMouseWheelE\"},{\"address\":\"0x8a09b8\",\"value\":\"_ZN3Vcl8Controls11TWinControl19CustomAlignPositionEPNS0_8TControlERiS4_S4_S4_RN6System5Types5TRectERKNS0_10TAlignInfoE\"},{\"address\":\"0x8a24b2\",\"value\":\"_ZN3Acl2Ui5Forms4Base14TACLCustomForm12SavePositionEPNS_11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x8a4cca\",\"value\":\"_ZN6System7Classes7TStream11GetPositionEv\"},{\"address\":\"0x8a5f0c\",\"value\":\"_ZN3Vcl8Controls12TMouseHelper13FWheelRoutingE\"},{\"address\":\"0x8a60a8\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cdtrEv\"},{\"address\":\"0x8a86de\",\"value\":\"_ZN6System7Classes7TStream11SetPositionEx\"},{\"address\":\"0x8a8f32\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel21DirectionToScrollCodeE\"},{\"address\":\"0x8af9b0\",\"value\":\"_ZN3Acl2Ui8Controls6Slider10TACLSlider11SetPositionEf\"},{\"address\":\"0x8b7568\",\"value\":\"_ZN3Acl2Ui8Controls15Compoundcontrol8Subclass27TACLCompoundControlSubClass10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE\"},{\"address\":\"0x8b88de\",\"value\":\"_ZN3Acl2Ui8Controls10Tabcontrol26acUIMouseWheelSwitchesTabsE\"},{\"address\":\"0x8b8b26\",\"value\":\"_ZN3Acl2Ui10Droptarget14TACLDropTarget8DoScrollEiNS0_8Controls4Base23TACLMouseWheelDirectionERKN6System5Types6TPointE\"},{\"address\":\"0x8b8c00\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cctrEv\"},{\"address\":\"0x8b8cc8\",\"value\":\"_ZN6System7Classes19TCustomMemoryStream4SeekExNS0_11TSeekOriginE\"},{\"address\":\"0x8ba5f6\",\"value\":\"_ZN3Acl2Ui8Controls4Base21TACLSubControlOptions11SetPositionENS_8Geometry10TACLBorderE\"},{\"address\":\"0x8ba838\",\"value\":\"_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cdtrEv\"},{\"address\":\"0x8bf470\",\"value\":\"_ZN3Acl2Ui8Controls15Compoundcontrol19TACLCompoundControl10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS6_7Classes17System_Classes__1ELS9_0ELS9_10EEERKNS6_5Types6TPointE\"},{\"address\":\"0x8c17fe\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14GetScrollLinesEN6System3SetINS4_7Classes17System_Classes__1ELS7_0ELS7_10EEE\"},{\"address\":\"0x8c34f4\",\"value\":\"_ZN3Acl2Ui8Controls4Base17TACLCustomControl10MouseWheelENS2_23TACLMouseWheelDirectionEN6System3SetINS5_7Classes17System_Classes__1ELS8_0ELS8_10EEERKNS5_5Types6TPointE\"},{\"address\":\"0x8c402e\",\"value\":\"_ZN3Acl2Ui5Forms4Base14TACLCustomForm12LoadPositionEPNS_11Fileformats3Ini11TACLIniFileE\"},{\"address\":\"0x8caa48\",\"value\":\"_ZN3Acl2Ui8Controls6Slider10TACLSlider20GetPositionAsIntegerEv\"},{\"address\":\"0x8cdb3c\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel12GetDirectionEi\"},{\"address\":\"0x8d1c56\",\"value\":\"_ZN3Acl2Ui8Controls8Treelist8Subclass20TACLTreeListSubClass17ProcessMouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE\"},{\"address\":\"0x8d496c\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel15ScrollLinesCtrlE\"},{\"address\":\"0x8d6758\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel11ScrollLinesE\"},{\"address\":\"0x8d7840\",\"value\":\"_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cctrEv\"},{\"address\":\"0x8d78ea\",\"value\":\"_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14ScrollLinesAltE\"},{\"address\":\"0x8d9688\",\"value\":\"_ZN6System7Classes7TStream4SeekEit\"}],\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.\",\"The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.\",\"Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.\",\"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Only Ghidra-defined string Data is observed; packed or undefined string bytes may be absent. Completeness applies to that inventory, and an empty search does not establish that text is absent from the artifact. If an address is known, use read_bytes and xrefs to inspect bytes and references.\",\"Regex mode uses Java Pattern semantics. Matcher or compiler stack exhaustion returns a resource constraint without closing the session; literal mode avoids regex recursion and returns complete matching values.\",\"Windows Ghidra P0 accepts native x86 and x86-64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.\",\"The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.\",\"Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.\"],\"relationship_coverage\":null,\"locations\":[],\"evidence_links\":[]}"
+      }
+    ],
+    "structuredContent": {
+      "evidence_id": "ev_a7a47187ae4a60b2823412376f57b53d55b2c5a83c2b12e5cfd7c5c2acb9785f",
+      "subject": {
+        "name": "AIMP.exe",
+        "digest": {
+          "sha256": "a9133dfac5ae28fa3d8891422ffd5a5097cb19a838392a3cd67f3fb80dc83b4f"
+        },
+        "local_path": "C:\\Program Files\\AIMP\\AIMP.exe",
+        "format": "pe",
+        "architecture": "x86_64"
+      },
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.1.4"
+      },
+      "analysis_profile": {
+        "provider": {
+          "id": "ghidra",
+          "name": "Ghidra",
+          "version": "12.1.4"
+        },
+        "parameters": {
+          "target_kind": "executable",
+          "target_format": "pe",
+          "executable_role": "application",
+          "managed": false,
+          "native_aot_metadata": {
+            "contract_revision": "rtr-9.1-x64-pe-read-only-v3",
+            "source_bytes": 134217728,
+            "work_units": 67108864,
+            "working_memory_bytes": 67108864,
+            "report_bytes": 4194304
+          },
+          "architecture": "x86_64",
+          "available_architectures": [
+            "x86_64"
+          ],
+          "import_mode": "ephemeral-source-immutable",
+          "pdb_observations": "program-info-v1",
+          "annotation_policy": "atomic-function-entry-metadata-v1",
+          "load_image_observations": "source-mappings-entry-context-v2",
+          "function_body_evidence": "complete-inclusive-ranges-v1",
+          "function_references": "complete-body-and-entry-reference-manager-v2",
+          "call_relationship_coverage": "function-body-call-coverage-v5",
+          "function_dossier_coverage": "observed-facets-and-call-relationships-v1",
+          "string_inventory_evidence": "defined-data-coverage-v1",
+          "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+          "procedure_file_offset_resolution": "address-first-unique-target-source-mapping-v2",
+          "instruction_flow_evidence": "decoded-return-pcode-v1",
+          "instruction_references": "exact-address-incoming-v1",
+          "function_boundary_observations": "ghidra-function-boundary-limitations-v3",
+          "no_return_repair": "disabled-windows-p0",
+          "process_launch": "official-headless-script-v1",
+          "jump_table_evidence": "typed-case-default-blocks-v1",
+          "decompiler_jump_loads": true,
+          "loader": "auto-from-header",
+          "language_id": "auto-from-header",
+          "compiler_spec_id": "auto-default",
+          "analyzer_preset": "ghidra-default+disabled:Decompiler Switch Analysis",
+          "analysis_options": {
+            "disabled_analyzers": [
+              "Decompiler Switch Analysis"
+            ]
+          }
+        },
+        "digest": "d55962fed3aed661acdc1bf131dd0edbad53d517dc897ade86195d22bfc19ee2"
+      },
+      "predicate_type": "rea.analysis",
+      "operation": "search_strings",
+      "parameters": {
+        "pattern": "Wave|Wheel|Seek|Position|BASS",
+        "mode": "regex",
+        "case_sensitive": false
+      },
+      "raw_result": [
+        {
+          "address": "0x468e4c",
+          "value": "Content-Disposition: attachment; filename=\""
+        },
+        {
+          "address": "0x46ef1c",
+          "value": "Content-Disposition: form-data; name=\""
+        },
+        {
+          "address": "0x4ae850",
+          "value": "ActionOnStartupRestorePosition"
+        },
+        {
+          "address": "0x4ae914",
+          "value": "MouseWheelAdjustsVolume"
+        },
+        {
+          "address": "0x4aec24",
+          "value": "MouseWheelAdjustsVolume"
+        },
+        {
+          "address": "0x4aec7c",
+          "value": "ActionOnStartupRestorePosition"
+        },
+        {
+          "address": "0x5abaec",
+          "value": "MouseWheelSwitchesTabs"
+        },
+        {
+          "address": "0x5b3600",
+          "value": "PositionMagnets"
+        },
+        {
+          "address": "0x5b362c",
+          "value": "PositionMagnetOffsets"
+        },
+        {
+          "address": "0x5b372c",
+          "value": "PositionMagnets"
+        },
+        {
+          "address": "0x5b3758",
+          "value": "PositionMagnetOffsets"
+        },
+        {
+          "address": "0x5b7870",
+          "value": "Position"
+        },
+        {
+          "address": "0x5b7fdc",
+          "value": "Position"
+        },
+        {
+          "address": "0x5cecab",
+          "value": "TASEWaveformDisplay"
+        },
+        {
+          "address": "0x5d6258",
+          "value": "Position"
+        },
+        {
+          "address": "0x609649",
+          "value": "#TASEPlaylistViewDropToPositionEvent"
+        },
+        {
+          "address": "0x61bbe6",
+          "value": "#TASEPlaylistServiceViewportPosition"
+        },
+        {
+          "address": "0x61c854",
+          "value": "ViewportPosition"
+        },
+        {
+          "address": "0x61cdc8",
+          "value": "ViewportPosition"
+        },
+        {
+          "address": "0x6663ef",
+          "value": "TASESliderWaveform"
+        },
+        {
+          "address": "0x666952",
+          "value": "TASESeekBar"
+        },
+        {
+          "address": "0x66696a",
+          "value": "TASESeekBarhff"
+        },
+        {
+          "address": "0x66772c",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x668d64",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x66b2b7",
+          "value": "TASETabControlKeyPositions"
+        },
+        {
+          "address": "0x689f4c",
+          "value": "Position"
+        },
+        {
+          "address": "0x689fa8",
+          "value": "Position"
+        },
+        {
+          "address": "0x68a0ac",
+          "value": "Position"
+        },
+        {
+          "address": "0x68a0fc",
+          "value": "Position"
+        },
+        {
+          "address": "0x68a2f0",
+          "value": "Position"
+        },
+        {
+          "address": "0x68ce08",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x68d64c",
+          "value": "procedure Execute(Data: TVisualizationData);\r\nbegin\r\n\r\n  // Data contains:\r\n  //    property Spectrum[channel, index]: Single\r\n  //        channel:\r\n  //           0 - left\r\n  //           1 - right\r\n  //           2 - left+right\r\n  //        index is band index [0..255]:\r\n  //           0 - 20 Hz\r\n  //           255 - 20 KHz\r\n  //    property Waveform[channel, index]: Single\r\n  //        channel:\r\n  //           0 - left\r\n  //           1 - right\r\n  //        index [0..511]\r\n\r\nend;"
+        },
+        {
+          "address": "0x69f4d1",
+          "value": "TASEPlayerPositionMarkers"
+        },
+        {
+          "address": "0x69fe97",
+          "value": "TASESeekBackwardAction"
+        },
+        {
+          "address": "0x6a085e",
+          "value": "+TASEProviderPlayerStateTrackPositionService"
+        },
+        {
+          "address": "0x6a14e4",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a150c",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6a1c78",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a1ca0",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6a22e8",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a25fc",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a2624",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6a3d51",
+          "value": "#TASEProviderPlayingFileInfoWaveform"
+        },
+        {
+          "address": "0x6a3d81",
+          "value": "#TASEProviderPlayingFileInfoWaveform =j"
+        },
+        {
+          "address": "0x6a40ae",
+          "value": "8TACLEnumerable<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a4346",
+          "value": ":TACLArrayManager<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a4529",
+          "value": "4TACLListOf<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a46b9",
+          "value": ":TACLThreadListOf<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a4e56",
+          "value": "-TASEProviderPlayingFileInfoWaveformCalculator"
+        },
+        {
+          "address": "0x6a4e91",
+          "value": "-TASEProviderPlayingFileInfoWaveformCalculator Nj"
+        },
+        {
+          "address": "0x6a50c6",
+          "value": "*TASEProviderPlayingFileInfoWaveformService"
+        },
+        {
+          "address": "0x6a58b8",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a58d8",
+          "value": "WaveformEnabled"
+        },
+        {
+          "address": "0x6a5ea8",
+          "value": "WaveformForNavigator"
+        },
+        {
+          "address": "0x6a62f8",
+          "value": "WaveformForNavigator"
+        },
+        {
+          "address": "0x6a7738",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a7918",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a7a60",
+          "value": "WaveformEnabled"
+        },
+        {
+          "address": "0x6a7a8c",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a9776",
+          "value": "<TACLListEnumerator<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6c0544",
+          "value": "SeekBar"
+        },
+        {
+          "address": "0x6c06a4",
+          "value": "SeekBar"
+        },
+        {
+          "address": "0x6c0af8",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6c5e4c",
+          "value": "WaveFormDisplay"
+        },
+        {
+          "address": "0x6cc654",
+          "value": "ClassSeekBar"
+        },
+        {
+          "address": "0x6cc8fc",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6ce6e4",
+          "value": "DropWheel_OK"
+        },
+        {
+          "address": "0x6ce70c",
+          "value": "DropWheel_CUR"
+        },
+        {
+          "address": "0x6ce734",
+          "value": "DropWheel_BTM"
+        },
+        {
+          "address": "0x6ce75c",
+          "value": "DropWheel_TOP"
+        },
+        {
+          "address": "0x6ce784",
+          "value": "DropWheel_RND"
+        },
+        {
+          "address": "0x6ce7ac",
+          "value": "DropWheel_CANCEL"
+        },
+        {
+          "address": "0x6d0a20",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d4c80",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d6f90",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6d6fe8",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6d7d9c",
+          "value": "DropWheel_Cancel"
+        },
+        {
+          "address": "0x6d7dcc",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d8cdc",
+          "value": "SeekBar"
+        },
+        {
+          "address": "0x6d8cf8",
+          "value": "ClassSeekBar"
+        },
+        {
+          "address": "0x6d8d20",
+          "value": "TraySeek"
+        },
+        {
+          "address": "0x6d95f0",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d9864",
+          "value": "DEFAULT-DROP-WHEEL-BK"
+        },
+        {
+          "address": "0x6d989c",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d98bc",
+          "value": "DEFAULT-DROP-WHEEL"
+        },
+        {
+          "address": "0x6d98f0",
+          "value": "DropWheel_TOP"
+        },
+        {
+          "address": "0x6d9918",
+          "value": "DropWheel_RND"
+        },
+        {
+          "address": "0x6d9940",
+          "value": "DropWheel_CUR"
+        },
+        {
+          "address": "0x6d9968",
+          "value": "DropWheel_BTM"
+        },
+        {
+          "address": "0x6d9990",
+          "value": "DropWheel_OK"
+        },
+        {
+          "address": "0x6db024",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6fa018",
+          "value": "Full Bass"
+        },
+        {
+          "address": "0x70a360",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x71fa20",
+          "value": "Position"
+        },
+        {
+          "address": "0x76aa50",
+          "value": "lbTrueBass"
+        },
+        {
+          "address": "0x777c55",
+          "value": "\ntsTrueBass"
+        },
+        {
+          "address": "0x782e52",
+          "value": "TAIMPDropWheelButtonh+x"
+        },
+        {
+          "address": "0x782e78",
+          "value": "\rAIMPDropWheel"
+        },
+        {
+          "address": "0x7834c7",
+          "value": "TAIMPDropWheel"
+        },
+        {
+          "address": "0x783502",
+          "value": "\rAIMPDropWheel"
+        },
+        {
+          "address": "0x7838c8",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x7883ce",
+          "value": "OptimFROG_seekPoint"
+        },
+        {
+          "address": "0x798676",
+          "value": "4TAIMPOldAddonsHelper.PlaylistEntrySetPosition$ActRec"
+        },
+        {
+          "address": "0x7eddc0",
+          "value": "acPlayerSeekBackwardExecute%"
+        },
+        {
+          "address": "0x7edde6",
+          "value": "acPlayerSeekForwardExecute2"
+        },
+        {
+          "address": "0x7f0b34",
+          "value": "SeekInc"
+        },
+        {
+          "address": "0x7f127c",
+          "value": "SeekInc"
+        },
+        {
+          "address": "0x7f177c",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x880db8",
+          "value": "_ZN9Basstypes12TBASSLibraryv04cctrEv"
+        },
+        {
+          "address": "0x88110c",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cctrEv"
+        },
+        {
+          "address": "0x8813ca",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv"
+        },
+        {
+          "address": "0x882002",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cctrEv"
+        },
+        {
+          "address": "0x882792",
+          "value": "_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigLoadEPN3Acl11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x882c74",
+          "value": "_ZN3Aso6Player10TASOPlayer11GetPositionEv"
+        },
+        {
+          "address": "0x8833aa",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi14initializationEv"
+        },
+        {
+          "address": "0x883c72",
+          "value": "_ZTVN3Aso10Visualizer22TASOWaveformVisualizerE"
+        },
+        {
+          "address": "0x8846e4",
+          "value": "_ZN9Basstypes12TBASSLibraryv04cdtrEv"
+        },
+        {
+          "address": "0x884a64",
+          "value": "_ZTRN9Apiplayer20IAIMPServiceWaveformE"
+        },
+        {
+          "address": "0x884a8e",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog14initializationEv"
+        },
+        {
+          "address": "0x88656a",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cctrEv"
+        },
+        {
+          "address": "0x886736",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv12FinalizationEv"
+        },
+        {
+          "address": "0x8886f8",
+          "value": "_ZN4Aimp7Plugins5Input4Bass14initializationEv"
+        },
+        {
+          "address": "0x888e50",
+          "value": "_ZTRN9Apiplayer30IAIMPExtensionWaveformProviderE"
+        },
+        {
+          "address": "0x888f1c",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cdtrEv"
+        },
+        {
+          "address": "0x88a17e",
+          "value": "_ZN9Basstypes12FinalizationEv"
+        },
+        {
+          "address": "0x88a376",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb"
+        },
+        {
+          "address": "0x88a5d6",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp414initializationEv"
+        },
+        {
+          "address": "0x88a75e",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6412FinalizationEv"
+        },
+        {
+          "address": "0x88bb30",
+          "value": "_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cdtrEv"
+        },
+        {
+          "address": "0x88bd0c",
+          "value": "_ZTVN4Aimp7Plugins5Input4Bass16TAIMPBASSLibraryE"
+        },
+        {
+          "address": "0x88cb44",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cdtrEv"
+        },
+        {
+          "address": "0x88cbb8",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6414initializationEv"
+        },
+        {
+          "address": "0x88d210",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cctrEv"
+        },
+        {
+          "address": "0x88d896",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cdtrEv"
+        },
+        {
+          "address": "0x88e376",
+          "value": "_ZN4Aimp7Plugins5Input4Bass12FinalizationEv"
+        },
+        {
+          "address": "0x88e3d8",
+          "value": "_ZN9Basstypes14initializationEv"
+        },
+        {
+          "address": "0x88e63e",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi12FinalizationEv"
+        },
+        {
+          "address": "0x88f1cc",
+          "value": "_ZTVN3Aso8Analysis8Waveform20TASOWaveformProviderE"
+        },
+        {
+          "address": "0x88f394",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv"
+        },
+        {
+          "address": "0x88f6f6",
+          "value": "_ZN3Aso8Analysis8Waveform14initializationEv"
+        },
+        {
+          "address": "0x88fc22",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp412FinalizationEv"
+        },
+        {
+          "address": "0x890634",
+          "value": "_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigSaveEPN3Acl11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x890ab2",
+          "value": "_ZN3Aso8Analysis8Waveform12FinalizationEv"
+        },
+        {
+          "address": "0x890f70",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv14initializationEv"
+        },
+        {
+          "address": "0x89124c",
+          "value": "_ZN3Aso6Player6Stream17TASOStreamOptions16SetSmoothSeekingEb"
+        },
+        {
+          "address": "0x89159e",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cdtrEv"
+        },
+        {
+          "address": "0x8918f0",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog12FinalizationEv"
+        },
+        {
+          "address": "0x8920a2",
+          "value": "_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cctrEv"
+        },
+        {
+          "address": "0x8921e2",
+          "value": "_ZN7Bassapi12FinalizationEv"
+        },
+        {
+          "address": "0x8928aa",
+          "value": "_ZN3Aso6Player10TASOPlayer11SetPositionEf"
+        },
+        {
+          "address": "0x8932c2",
+          "value": "_ZN7Bassapi14initializationEv"
+        },
+        {
+          "address": "0x893b8a",
+          "value": "_ZN3Vcl5Forms11TCustomForm17MouseWheelHandlerERN6Winapi8Messages8TMessageE"
+        },
+        {
+          "address": "0x894d82",
+          "value": "_ZN3Vcl5Forms11TCustomForm11SetPositionENS0_9TPositionE"
+        },
+        {
+          "address": "0x896fc8",
+          "value": "_ZTVN3Acl2Ui8Controls4Base14TACLMouseWheelE"
+        },
+        {
+          "address": "0x898284",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel18DirectionToIntegerE"
+        },
+        {
+          "address": "0x898ba0",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel22DirectionToScrollCodeIE"
+        },
+        {
+          "address": "0x89dc9c",
+          "value": "_ZN3Vcl8Controls8TControl12WMMouseWheelERN6Winapi8Messages13TWMMouseWheelE"
+        },
+        {
+          "address": "0x89eb7e",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14HWheelToVWheelERKN6Winapi8Messages13TWMMouseWheelE"
+        },
+        {
+          "address": "0x8a09b8",
+          "value": "_ZN3Vcl8Controls11TWinControl19CustomAlignPositionEPNS0_8TControlERiS4_S4_S4_RN6System5Types5TRectERKNS0_10TAlignInfoE"
+        },
+        {
+          "address": "0x8a24b2",
+          "value": "_ZN3Acl2Ui5Forms4Base14TACLCustomForm12SavePositionEPNS_11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x8a4cca",
+          "value": "_ZN6System7Classes7TStream11GetPositionEv"
+        },
+        {
+          "address": "0x8a5f0c",
+          "value": "_ZN3Vcl8Controls12TMouseHelper13FWheelRoutingE"
+        },
+        {
+          "address": "0x8a60a8",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cdtrEv"
+        },
+        {
+          "address": "0x8a86de",
+          "value": "_ZN6System7Classes7TStream11SetPositionEx"
+        },
+        {
+          "address": "0x8a8f32",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel21DirectionToScrollCodeE"
+        },
+        {
+          "address": "0x8af9b0",
+          "value": "_ZN3Acl2Ui8Controls6Slider10TACLSlider11SetPositionEf"
+        },
+        {
+          "address": "0x8b7568",
+          "value": "_ZN3Acl2Ui8Controls15Compoundcontrol8Subclass27TACLCompoundControlSubClass10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE"
+        },
+        {
+          "address": "0x8b88de",
+          "value": "_ZN3Acl2Ui8Controls10Tabcontrol26acUIMouseWheelSwitchesTabsE"
+        },
+        {
+          "address": "0x8b8b26",
+          "value": "_ZN3Acl2Ui10Droptarget14TACLDropTarget8DoScrollEiNS0_8Controls4Base23TACLMouseWheelDirectionERKN6System5Types6TPointE"
+        },
+        {
+          "address": "0x8b8c00",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cctrEv"
+        },
+        {
+          "address": "0x8b8cc8",
+          "value": "_ZN6System7Classes19TCustomMemoryStream4SeekExNS0_11TSeekOriginE"
+        },
+        {
+          "address": "0x8ba5f6",
+          "value": "_ZN3Acl2Ui8Controls4Base21TACLSubControlOptions11SetPositionENS_8Geometry10TACLBorderE"
+        },
+        {
+          "address": "0x8ba838",
+          "value": "_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cdtrEv"
+        },
+        {
+          "address": "0x8bf470",
+          "value": "_ZN3Acl2Ui8Controls15Compoundcontrol19TACLCompoundControl10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS6_7Classes17System_Classes__1ELS9_0ELS9_10EEERKNS6_5Types6TPointE"
+        },
+        {
+          "address": "0x8c17fe",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14GetScrollLinesEN6System3SetINS4_7Classes17System_Classes__1ELS7_0ELS7_10EEE"
+        },
+        {
+          "address": "0x8c34f4",
+          "value": "_ZN3Acl2Ui8Controls4Base17TACLCustomControl10MouseWheelENS2_23TACLMouseWheelDirectionEN6System3SetINS5_7Classes17System_Classes__1ELS8_0ELS8_10EEERKNS5_5Types6TPointE"
+        },
+        {
+          "address": "0x8c402e",
+          "value": "_ZN3Acl2Ui5Forms4Base14TACLCustomForm12LoadPositionEPNS_11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x8caa48",
+          "value": "_ZN3Acl2Ui8Controls6Slider10TACLSlider20GetPositionAsIntegerEv"
+        },
+        {
+          "address": "0x8cdb3c",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel12GetDirectionEi"
+        },
+        {
+          "address": "0x8d1c56",
+          "value": "_ZN3Acl2Ui8Controls8Treelist8Subclass20TACLTreeListSubClass17ProcessMouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE"
+        },
+        {
+          "address": "0x8d496c",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel15ScrollLinesCtrlE"
+        },
+        {
+          "address": "0x8d6758",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel11ScrollLinesE"
+        },
+        {
+          "address": "0x8d7840",
+          "value": "_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cctrEv"
+        },
+        {
+          "address": "0x8d78ea",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14ScrollLinesAltE"
+        },
+        {
+          "address": "0x8d9688",
+          "value": "_ZN6System7Classes7TStream4SeekEit"
+        }
+      ],
+      "normalized_result": [
+        {
+          "address": "0x468e4c",
+          "value": "Content-Disposition: attachment; filename=\""
+        },
+        {
+          "address": "0x46ef1c",
+          "value": "Content-Disposition: form-data; name=\""
+        },
+        {
+          "address": "0x4ae850",
+          "value": "ActionOnStartupRestorePosition"
+        },
+        {
+          "address": "0x4ae914",
+          "value": "MouseWheelAdjustsVolume"
+        },
+        {
+          "address": "0x4aec24",
+          "value": "MouseWheelAdjustsVolume"
+        },
+        {
+          "address": "0x4aec7c",
+          "value": "ActionOnStartupRestorePosition"
+        },
+        {
+          "address": "0x5abaec",
+          "value": "MouseWheelSwitchesTabs"
+        },
+        {
+          "address": "0x5b3600",
+          "value": "PositionMagnets"
+        },
+        {
+          "address": "0x5b362c",
+          "value": "PositionMagnetOffsets"
+        },
+        {
+          "address": "0x5b372c",
+          "value": "PositionMagnets"
+        },
+        {
+          "address": "0x5b3758",
+          "value": "PositionMagnetOffsets"
+        },
+        {
+          "address": "0x5b7870",
+          "value": "Position"
+        },
+        {
+          "address": "0x5b7fdc",
+          "value": "Position"
+        },
+        {
+          "address": "0x5cecab",
+          "value": "TASEWaveformDisplay"
+        },
+        {
+          "address": "0x5d6258",
+          "value": "Position"
+        },
+        {
+          "address": "0x609649",
+          "value": "#TASEPlaylistViewDropToPositionEvent"
+        },
+        {
+          "address": "0x61bbe6",
+          "value": "#TASEPlaylistServiceViewportPosition"
+        },
+        {
+          "address": "0x61c854",
+          "value": "ViewportPosition"
+        },
+        {
+          "address": "0x61cdc8",
+          "value": "ViewportPosition"
+        },
+        {
+          "address": "0x6663ef",
+          "value": "TASESliderWaveform"
+        },
+        {
+          "address": "0x666952",
+          "value": "TASESeekBar"
+        },
+        {
+          "address": "0x66696a",
+          "value": "TASESeekBarhff"
+        },
+        {
+          "address": "0x66772c",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x668d64",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x66b2b7",
+          "value": "TASETabControlKeyPositions"
+        },
+        {
+          "address": "0x689f4c",
+          "value": "Position"
+        },
+        {
+          "address": "0x689fa8",
+          "value": "Position"
+        },
+        {
+          "address": "0x68a0ac",
+          "value": "Position"
+        },
+        {
+          "address": "0x68a0fc",
+          "value": "Position"
+        },
+        {
+          "address": "0x68a2f0",
+          "value": "Position"
+        },
+        {
+          "address": "0x68ce08",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x68d64c",
+          "value": "procedure Execute(Data: TVisualizationData);\r\nbegin\r\n\r\n  // Data contains:\r\n  //    property Spectrum[channel, index]: Single\r\n  //        channel:\r\n  //           0 - left\r\n  //           1 - right\r\n  //           2 - left+right\r\n  //        index is band index [0..255]:\r\n  //           0 - 20 Hz\r\n  //           255 - 20 KHz\r\n  //    property Waveform[channel, index]: Single\r\n  //        channel:\r\n  //           0 - left\r\n  //           1 - right\r\n  //        index [0..511]\r\n\r\nend;"
+        },
+        {
+          "address": "0x69f4d1",
+          "value": "TASEPlayerPositionMarkers"
+        },
+        {
+          "address": "0x69fe97",
+          "value": "TASESeekBackwardAction"
+        },
+        {
+          "address": "0x6a085e",
+          "value": "+TASEProviderPlayerStateTrackPositionService"
+        },
+        {
+          "address": "0x6a14e4",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a150c",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6a1c78",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a1ca0",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6a22e8",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a25fc",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6a2624",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6a3d51",
+          "value": "#TASEProviderPlayingFileInfoWaveform"
+        },
+        {
+          "address": "0x6a3d81",
+          "value": "#TASEProviderPlayingFileInfoWaveform =j"
+        },
+        {
+          "address": "0x6a40ae",
+          "value": "8TACLEnumerable<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a4346",
+          "value": ":TACLArrayManager<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a4529",
+          "value": "4TACLListOf<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a46b9",
+          "value": ":TACLThreadListOf<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6a4e56",
+          "value": "-TASEProviderPlayingFileInfoWaveformCalculator"
+        },
+        {
+          "address": "0x6a4e91",
+          "value": "-TASEProviderPlayingFileInfoWaveformCalculator Nj"
+        },
+        {
+          "address": "0x6a50c6",
+          "value": "*TASEProviderPlayingFileInfoWaveformService"
+        },
+        {
+          "address": "0x6a58b8",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a58d8",
+          "value": "WaveformEnabled"
+        },
+        {
+          "address": "0x6a5ea8",
+          "value": "WaveformForNavigator"
+        },
+        {
+          "address": "0x6a62f8",
+          "value": "WaveformForNavigator"
+        },
+        {
+          "address": "0x6a7738",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a7918",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a7a60",
+          "value": "WaveformEnabled"
+        },
+        {
+          "address": "0x6a7a8c",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6a9776",
+          "value": "<TACLListEnumerator<apiPlayer.IAIMPExtensionWaveformProvider>"
+        },
+        {
+          "address": "0x6c0544",
+          "value": "SeekBar"
+        },
+        {
+          "address": "0x6c06a4",
+          "value": "SeekBar"
+        },
+        {
+          "address": "0x6c0af8",
+          "value": "Waveform"
+        },
+        {
+          "address": "0x6c5e4c",
+          "value": "WaveFormDisplay"
+        },
+        {
+          "address": "0x6cc654",
+          "value": "ClassSeekBar"
+        },
+        {
+          "address": "0x6cc8fc",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6ce6e4",
+          "value": "DropWheel_OK"
+        },
+        {
+          "address": "0x6ce70c",
+          "value": "DropWheel_CUR"
+        },
+        {
+          "address": "0x6ce734",
+          "value": "DropWheel_BTM"
+        },
+        {
+          "address": "0x6ce75c",
+          "value": "DropWheel_TOP"
+        },
+        {
+          "address": "0x6ce784",
+          "value": "DropWheel_RND"
+        },
+        {
+          "address": "0x6ce7ac",
+          "value": "DropWheel_CANCEL"
+        },
+        {
+          "address": "0x6d0a20",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d4c80",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d6f90",
+          "value": "TrackPositionRemaining"
+        },
+        {
+          "address": "0x6d6fe8",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x6d7d9c",
+          "value": "DropWheel_Cancel"
+        },
+        {
+          "address": "0x6d7dcc",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d8cdc",
+          "value": "SeekBar"
+        },
+        {
+          "address": "0x6d8cf8",
+          "value": "ClassSeekBar"
+        },
+        {
+          "address": "0x6d8d20",
+          "value": "TraySeek"
+        },
+        {
+          "address": "0x6d95f0",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d9864",
+          "value": "DEFAULT-DROP-WHEEL-BK"
+        },
+        {
+          "address": "0x6d989c",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6d98bc",
+          "value": "DEFAULT-DROP-WHEEL"
+        },
+        {
+          "address": "0x6d98f0",
+          "value": "DropWheel_TOP"
+        },
+        {
+          "address": "0x6d9918",
+          "value": "DropWheel_RND"
+        },
+        {
+          "address": "0x6d9940",
+          "value": "DropWheel_CUR"
+        },
+        {
+          "address": "0x6d9968",
+          "value": "DropWheel_BTM"
+        },
+        {
+          "address": "0x6d9990",
+          "value": "DropWheel_OK"
+        },
+        {
+          "address": "0x6db024",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x6fa018",
+          "value": "Full Bass"
+        },
+        {
+          "address": "0x70a360",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x71fa20",
+          "value": "Position"
+        },
+        {
+          "address": "0x76aa50",
+          "value": "lbTrueBass"
+        },
+        {
+          "address": "0x777c55",
+          "value": "\ntsTrueBass"
+        },
+        {
+          "address": "0x782e52",
+          "value": "TAIMPDropWheelButtonh+x"
+        },
+        {
+          "address": "0x782e78",
+          "value": "\rAIMPDropWheel"
+        },
+        {
+          "address": "0x7834c7",
+          "value": "TAIMPDropWheel"
+        },
+        {
+          "address": "0x783502",
+          "value": "\rAIMPDropWheel"
+        },
+        {
+          "address": "0x7838c8",
+          "value": "DropWheel"
+        },
+        {
+          "address": "0x7883ce",
+          "value": "OptimFROG_seekPoint"
+        },
+        {
+          "address": "0x798676",
+          "value": "4TAIMPOldAddonsHelper.PlaylistEntrySetPosition$ActRec"
+        },
+        {
+          "address": "0x7eddc0",
+          "value": "acPlayerSeekBackwardExecute%"
+        },
+        {
+          "address": "0x7edde6",
+          "value": "acPlayerSeekForwardExecute2"
+        },
+        {
+          "address": "0x7f0b34",
+          "value": "SeekInc"
+        },
+        {
+          "address": "0x7f127c",
+          "value": "SeekInc"
+        },
+        {
+          "address": "0x7f177c",
+          "value": "TrackPosition"
+        },
+        {
+          "address": "0x880db8",
+          "value": "_ZN9Basstypes12TBASSLibraryv04cctrEv"
+        },
+        {
+          "address": "0x88110c",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cctrEv"
+        },
+        {
+          "address": "0x8813ca",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv"
+        },
+        {
+          "address": "0x882002",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cctrEv"
+        },
+        {
+          "address": "0x882792",
+          "value": "_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigLoadEPN3Acl11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x882c74",
+          "value": "_ZN3Aso6Player10TASOPlayer11GetPositionEv"
+        },
+        {
+          "address": "0x8833aa",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi14initializationEv"
+        },
+        {
+          "address": "0x883c72",
+          "value": "_ZTVN3Aso10Visualizer22TASOWaveformVisualizerE"
+        },
+        {
+          "address": "0x8846e4",
+          "value": "_ZN9Basstypes12TBASSLibraryv04cdtrEv"
+        },
+        {
+          "address": "0x884a64",
+          "value": "_ZTRN9Apiplayer20IAIMPServiceWaveformE"
+        },
+        {
+          "address": "0x884a8e",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog14initializationEv"
+        },
+        {
+          "address": "0x88656a",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cctrEv"
+        },
+        {
+          "address": "0x886736",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv12FinalizationEv"
+        },
+        {
+          "address": "0x8886f8",
+          "value": "_ZN4Aimp7Plugins5Input4Bass14initializationEv"
+        },
+        {
+          "address": "0x888e50",
+          "value": "_ZTRN9Apiplayer30IAIMPExtensionWaveformProviderE"
+        },
+        {
+          "address": "0x888f1c",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi19TAIMPBASSMIDIPluginv04cdtrEv"
+        },
+        {
+          "address": "0x88a17e",
+          "value": "_ZN9Basstypes12FinalizationEv"
+        },
+        {
+          "address": "0x88a376",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb"
+        },
+        {
+          "address": "0x88a5d6",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp414initializationEv"
+        },
+        {
+          "address": "0x88a75e",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6412FinalizationEv"
+        },
+        {
+          "address": "0x88bb30",
+          "value": "_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cdtrEv"
+        },
+        {
+          "address": "0x88bd0c",
+          "value": "_ZTVN4Aimp7Plugins5Input4Bass16TAIMPBASSLibraryE"
+        },
+        {
+          "address": "0x88cb44",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv22TAIMPBASSWavPackPluginv04cdtrEv"
+        },
+        {
+          "address": "0x88cbb8",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6414initializationEv"
+        },
+        {
+          "address": "0x88d210",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cctrEv"
+        },
+        {
+          "address": "0x88d896",
+          "value": "_ZN4Aimp7Plugins5Input6Wave6421TAIMPFileFormatWave64v04cdtrEv"
+        },
+        {
+          "address": "0x88e376",
+          "value": "_ZN4Aimp7Plugins5Input4Bass12FinalizationEv"
+        },
+        {
+          "address": "0x88e3d8",
+          "value": "_ZN9Basstypes14initializationEv"
+        },
+        {
+          "address": "0x88e63e",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi12FinalizationEv"
+        },
+        {
+          "address": "0x88f1cc",
+          "value": "_ZTVN3Aso8Analysis8Waveform20TASOWaveformProviderE"
+        },
+        {
+          "address": "0x88f394",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv"
+        },
+        {
+          "address": "0x88f6f6",
+          "value": "_ZN3Aso8Analysis8Waveform14initializationEv"
+        },
+        {
+          "address": "0x88fc22",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp412FinalizationEv"
+        },
+        {
+          "address": "0x890634",
+          "value": "_ZN4Aimp7Plugins5Input4Bass16TAIMPBASSLibrary10ConfigSaveEPN3Acl11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x890ab2",
+          "value": "_ZN3Aso8Analysis8Waveform12FinalizationEv"
+        },
+        {
+          "address": "0x890f70",
+          "value": "_ZN4Aimp7Plugins5Input4Bass2Wv14initializationEv"
+        },
+        {
+          "address": "0x89124c",
+          "value": "_ZN3Aso6Player6Stream17TASOStreamOptions16SetSmoothSeekingEb"
+        },
+        {
+          "address": "0x89159e",
+          "value": "_ZN4Aimp7Plugins5Input4Bass3Mp418TAIMPBASSM4APluginv04cdtrEv"
+        },
+        {
+          "address": "0x8918f0",
+          "value": "_ZN4Aimp7Plugins5Input4Bass4Midi14Settingsdialog12FinalizationEv"
+        },
+        {
+          "address": "0x8920a2",
+          "value": "_ZN4Aimp7Plugins5Input4Bass15TAIMPBASSPluginv04cctrEv"
+        },
+        {
+          "address": "0x8921e2",
+          "value": "_ZN7Bassapi12FinalizationEv"
+        },
+        {
+          "address": "0x8928aa",
+          "value": "_ZN3Aso6Player10TASOPlayer11SetPositionEf"
+        },
+        {
+          "address": "0x8932c2",
+          "value": "_ZN7Bassapi14initializationEv"
+        },
+        {
+          "address": "0x893b8a",
+          "value": "_ZN3Vcl5Forms11TCustomForm17MouseWheelHandlerERN6Winapi8Messages8TMessageE"
+        },
+        {
+          "address": "0x894d82",
+          "value": "_ZN3Vcl5Forms11TCustomForm11SetPositionENS0_9TPositionE"
+        },
+        {
+          "address": "0x896fc8",
+          "value": "_ZTVN3Acl2Ui8Controls4Base14TACLMouseWheelE"
+        },
+        {
+          "address": "0x898284",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel18DirectionToIntegerE"
+        },
+        {
+          "address": "0x898ba0",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel22DirectionToScrollCodeIE"
+        },
+        {
+          "address": "0x89dc9c",
+          "value": "_ZN3Vcl8Controls8TControl12WMMouseWheelERN6Winapi8Messages13TWMMouseWheelE"
+        },
+        {
+          "address": "0x89eb7e",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14HWheelToVWheelERKN6Winapi8Messages13TWMMouseWheelE"
+        },
+        {
+          "address": "0x8a09b8",
+          "value": "_ZN3Vcl8Controls11TWinControl19CustomAlignPositionEPNS0_8TControlERiS4_S4_S4_RN6System5Types5TRectERKNS0_10TAlignInfoE"
+        },
+        {
+          "address": "0x8a24b2",
+          "value": "_ZN3Acl2Ui5Forms4Base14TACLCustomForm12SavePositionEPNS_11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x8a4cca",
+          "value": "_ZN6System7Classes7TStream11GetPositionEv"
+        },
+        {
+          "address": "0x8a5f0c",
+          "value": "_ZN3Vcl8Controls12TMouseHelper13FWheelRoutingE"
+        },
+        {
+          "address": "0x8a60a8",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cdtrEv"
+        },
+        {
+          "address": "0x8a86de",
+          "value": "_ZN6System7Classes7TStream11SetPositionEx"
+        },
+        {
+          "address": "0x8a8f32",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel21DirectionToScrollCodeE"
+        },
+        {
+          "address": "0x8af9b0",
+          "value": "_ZN3Acl2Ui8Controls6Slider10TACLSlider11SetPositionEf"
+        },
+        {
+          "address": "0x8b7568",
+          "value": "_ZN3Acl2Ui8Controls15Compoundcontrol8Subclass27TACLCompoundControlSubClass10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE"
+        },
+        {
+          "address": "0x8b88de",
+          "value": "_ZN3Acl2Ui8Controls10Tabcontrol26acUIMouseWheelSwitchesTabsE"
+        },
+        {
+          "address": "0x8b8b26",
+          "value": "_ZN3Acl2Ui10Droptarget14TACLDropTarget8DoScrollEiNS0_8Controls4Base23TACLMouseWheelDirectionERKN6System5Types6TPointE"
+        },
+        {
+          "address": "0x8b8c00",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheelv04cctrEv"
+        },
+        {
+          "address": "0x8b8cc8",
+          "value": "_ZN6System7Classes19TCustomMemoryStream4SeekExNS0_11TSeekOriginE"
+        },
+        {
+          "address": "0x8ba5f6",
+          "value": "_ZN3Acl2Ui8Controls4Base21TACLSubControlOptions11SetPositionENS_8Geometry10TACLBorderE"
+        },
+        {
+          "address": "0x8ba838",
+          "value": "_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cdtrEv"
+        },
+        {
+          "address": "0x8bf470",
+          "value": "_ZN3Acl2Ui8Controls15Compoundcontrol19TACLCompoundControl10MouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS6_7Classes17System_Classes__1ELS9_0ELS9_10EEERKNS6_5Types6TPointE"
+        },
+        {
+          "address": "0x8c17fe",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14GetScrollLinesEN6System3SetINS4_7Classes17System_Classes__1ELS7_0ELS7_10EEE"
+        },
+        {
+          "address": "0x8c34f4",
+          "value": "_ZN3Acl2Ui8Controls4Base17TACLCustomControl10MouseWheelENS2_23TACLMouseWheelDirectionEN6System3SetINS5_7Classes17System_Classes__1ELS8_0ELS8_10EEERKNS5_5Types6TPointE"
+        },
+        {
+          "address": "0x8c402e",
+          "value": "_ZN3Acl2Ui5Forms4Base14TACLCustomForm12LoadPositionEPNS_11Fileformats3Ini11TACLIniFileE"
+        },
+        {
+          "address": "0x8caa48",
+          "value": "_ZN3Acl2Ui8Controls6Slider10TACLSlider20GetPositionAsIntegerEv"
+        },
+        {
+          "address": "0x8cdb3c",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel12GetDirectionEi"
+        },
+        {
+          "address": "0x8d1c56",
+          "value": "_ZN3Acl2Ui8Controls8Treelist8Subclass20TACLTreeListSubClass17ProcessMouseWheelENS1_4Base23TACLMouseWheelDirectionEN6System3SetINS7_7Classes17System_Classes__1ELSA_0ELSA_10EEE"
+        },
+        {
+          "address": "0x8d496c",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel15ScrollLinesCtrlE"
+        },
+        {
+          "address": "0x8d6758",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel11ScrollLinesE"
+        },
+        {
+          "address": "0x8d7840",
+          "value": "_ZN3Acl2Ui5Forms4Base24TACLFormMouseWheelHelperv04cctrEv"
+        },
+        {
+          "address": "0x8d78ea",
+          "value": "_ZN3Acl2Ui8Controls4Base14TACLMouseWheel14ScrollLinesAltE"
+        },
+        {
+          "address": "0x8d9688",
+          "value": "_ZN6System7Classes7TStream4SeekEit"
+        }
+      ],
+      "confidence": "observed",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "Only Ghidra-defined string Data is observed; packed or undefined string bytes may be absent. Completeness applies to that inventory, and an empty search does not establish that text is absent from the artifact. If an address is known, use read_bytes and xrefs to inspect bytes and references.",
+        "Regex mode uses Java Pattern semantics. Matcher or compiler stack exhaustion returns a resource constraint without closing the session; literal mode avoids regex recursion and returns complete matching values.",
+        "Windows Ghidra P0 accepts native x86 and x86-64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically."
+      ],
+      "relationship_coverage": null,
+      "locations": [],
+      "evidence_links": []
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 5
+}

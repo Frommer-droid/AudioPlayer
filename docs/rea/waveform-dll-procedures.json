@@ -1,0 +1,346 @@
+{
+  "result": {
+    "_meta": {
+      "provenance": {
+        "untrusted_content": true,
+        "source": "analysis_target"
+      }
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"evidence_id\":\"ev_4468f0707bd3064243e9f57af474c4517ba6f5be0546a572ecdb310bb5f46ce5\",\"subject\":{\"name\":\"AIMP.Shared.dll\",\"digest\":{\"sha256\":\"1a61c2ed09a7edf9a7dee920a0c839af5a9cb9989eece7e69ff9b8c3a6d7f7b0\"},\"local_path\":\"C:\\\\Program Files\\\\AIMP\\\\AIMP.Shared.dll\",\"format\":\"pe\",\"architecture\":\"x86_64\"},\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"pe\",\"executable_role\":\"shared-library\",\"managed\":false,\"native_aot_metadata\":{\"contract_revision\":\"rtr-9.1-x64-pe-read-only-v3\",\"source_bytes\":134217728,\"work_units\":67108864,\"working_memory_bytes\":67108864,\"report_bytes\":4194304},\"architecture\":\"x86_64\",\"available_architectures\":[\"x86_64\"],\"import_mode\":\"ephemeral-source-immutable\",\"pdb_observations\":\"program-info-v1\",\"annotation_policy\":\"atomic-function-entry-metadata-v1\",\"load_image_observations\":\"source-mappings-entry-context-v2\",\"function_body_evidence\":\"complete-inclusive-ranges-v1\",\"function_references\":\"complete-body-and-entry-reference-manager-v2\",\"call_relationship_coverage\":\"function-body-call-coverage-v5\",\"function_dossier_coverage\":\"observed-facets-and-call-relationships-v1\",\"string_inventory_evidence\":\"defined-data-coverage-v1\",\"location_resolution\":\"explicit-address-exact-entry-symbol-first-v3\",\"procedure_file_offset_resolution\":\"address-first-unique-target-source-mapping-v2\",\"instruction_flow_evidence\":\"decoded-return-pcode-v1\",\"instruction_references\":\"exact-address-incoming-v1\",\"function_boundary_observations\":\"ghidra-function-boundary-limitations-v3\",\"no_return_repair\":\"disabled-windows-p0\",\"process_launch\":\"official-headless-script-v1\",\"jump_table_evidence\":\"typed-case-default-blocks-v1\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default+disabled:Decompiler Switch Analysis\",\"analysis_options\":{\"disabled_analyzers\":[\"Decompiler Switch Analysis\"]}},\"digest\":\"84839a838f4194173b25345177b41901fe5541588472da6259f5017150bc568c\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"search_procedures\",\"parameters\":{\"pattern\":\"Waveform|WaveForm|WaveCache|Peak\",\"mode\":\"regex\",\"case_sensitive\":false},\"raw_result\":[{\"address\":\"EXTERNAL:0x2f8\",\"value\":\"AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf\"},{\"address\":\"0x40d480\",\"value\":\"_ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv\"},{\"address\":\"0x491db0\",\"value\":\"AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf\"},{\"address\":\"0x51ece0\",\"value\":\"_ZN3Aso5Types18CreateWaveFormatExENS0_16TASOSampleFormatEii\"},{\"address\":\"0x51ef60\",\"value\":\"_ZN3Aso5Types16TASOStreamFormat10InitializeEP13tWAVEFORMATEX\"},{\"address\":\"0x51f130\",\"value\":\"_ZN3Aso5Types16TASOStreamFormat12ToWaveFormatEv\"},{\"address\":\"0x51f570\",\"value\":\"_ZN3Aso5Types21TWaveFormatExtensibleC1ENS0_16TASOSampleFormatEii\"},{\"address\":\"0x53be50\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyserC3EPNS1_27TASOAutoCorrelationFunctionE\"},{\"address\":\"0x53bf20\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser19CalculateMassCenterEii\"},{\"address\":\"0x53bfa0\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser13CalculatePeakEv\"},{\"address\":\"0x53c150\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindCenterEi\"},{\"address\":\"0x53c250\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser20FindCrossingPositionEfii\"},{\"address\":\"0x53c290\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindGroundEii\"},{\"address\":\"0x53c3a0\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser7FindTopEi\"},{\"address\":\"0x53cd00\",\"value\":\"_ZN3Aso8Analysis7asoPeakERff\"},{\"address\":\"0x59f130\",\"value\":\"_ZN3Aso10Processors16TASOBiquadFilter18CalculatePeakingEQEffff\"},{\"address\":\"0x5a0d30\",\"value\":\"_ZN3Aso10Visualizer14TASOVisualizer18CalculateWavePeaksERN10Apivisuals15TAIMPVisualDataE\"},{\"address\":\"0x5a0e50\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\"},{\"address\":\"0x5a0ec0\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb\"},{\"address\":\"0x5a0f40\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectE\"},{\"address\":\"0x5a1120\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectEb\"},{\"address\":\"0x5a11c0\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv\"},{\"address\":\"0x5cd3e0\",\"value\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProviderv04IntfE\"},{\"address\":\"0x5cd6f0\",\"value\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\"},{\"address\":\"0x5cdbd0\",\"value\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\"},{\"address\":\"0x5cde20\",\"value\":\"_ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\"},{\"address\":\"0x5cde70\",\"value\":\"_ZN3Aso8Analysis8Waveform12FinalizationEv\"},{\"address\":\"0x5cde80\",\"value\":\"_ZN3Aso8Analysis8Waveform14initializationEv\"},{\"address\":\"0x5d27c0\",\"value\":\"_ZN3Aso6Player5Radio6Stream16TASORemoteStream19SetWaveformProviderEN6System15DelphiInterfaceINS2_32IASORemoteStreamWaveformProviderEEE\"}],\"normalized_result\":[{\"address\":\"EXTERNAL:0x2f8\",\"value\":\"AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf\"},{\"address\":\"0x40d480\",\"value\":\"_ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv\"},{\"address\":\"0x491db0\",\"value\":\"AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf\"},{\"address\":\"0x51ece0\",\"value\":\"_ZN3Aso5Types18CreateWaveFormatExENS0_16TASOSampleFormatEii\"},{\"address\":\"0x51ef60\",\"value\":\"_ZN3Aso5Types16TASOStreamFormat10InitializeEP13tWAVEFORMATEX\"},{\"address\":\"0x51f130\",\"value\":\"_ZN3Aso5Types16TASOStreamFormat12ToWaveFormatEv\"},{\"address\":\"0x51f570\",\"value\":\"_ZN3Aso5Types21TWaveFormatExtensibleC1ENS0_16TASOSampleFormatEii\"},{\"address\":\"0x53be50\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyserC3EPNS1_27TASOAutoCorrelationFunctionE\"},{\"address\":\"0x53bf20\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser19CalculateMassCenterEii\"},{\"address\":\"0x53bfa0\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser13CalculatePeakEv\"},{\"address\":\"0x53c150\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindCenterEi\"},{\"address\":\"0x53c250\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser20FindCrossingPositionEfii\"},{\"address\":\"0x53c290\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindGroundEii\"},{\"address\":\"0x53c3a0\",\"value\":\"_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser7FindTopEi\"},{\"address\":\"0x53cd00\",\"value\":\"_ZN3Aso8Analysis7asoPeakERff\"},{\"address\":\"0x59f130\",\"value\":\"_ZN3Aso10Processors16TASOBiquadFilter18CalculatePeakingEQEffff\"},{\"address\":\"0x5a0d30\",\"value\":\"_ZN3Aso10Visualizer14TASOVisualizer18CalculateWavePeaksERN10Apivisuals15TAIMPVisualDataE\"},{\"address\":\"0x5a0e50\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\"},{\"address\":\"0x5a0ec0\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb\"},{\"address\":\"0x5a0f40\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectE\"},{\"address\":\"0x5a1120\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectEb\"},{\"address\":\"0x5a11c0\",\"value\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv\"},{\"address\":\"0x5cd3e0\",\"value\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProviderv04IntfE\"},{\"address\":\"0x5cd6f0\",\"value\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\"},{\"address\":\"0x5cdbd0\",\"value\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\"},{\"address\":\"0x5cde20\",\"value\":\"_ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\"},{\"address\":\"0x5cde70\",\"value\":\"_ZN3Aso8Analysis8Waveform12FinalizationEv\"},{\"address\":\"0x5cde80\",\"value\":\"_ZN3Aso8Analysis8Waveform14initializationEv\"},{\"address\":\"0x5d27c0\",\"value\":\"_ZN3Aso6Player5Radio6Stream16TASORemoteStream19SetWaveformProviderEN6System15DelphiInterfaceINS2_32IASORemoteStreamWaveformProviderEEE\"}],\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.\",\"The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.\",\"Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.\",\"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"Regex mode uses Java Pattern semantics. Matcher or compiler stack exhaustion returns a resource constraint without closing the session; literal mode avoids regex recursion and returns complete matching values.\",\"Windows Ghidra P0 accepts native x86 and x86-64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.\",\"The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.\",\"Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.\"],\"relationship_coverage\":null,\"locations\":[],\"evidence_links\":[]}"
+      }
+    ],
+    "structuredContent": {
+      "evidence_id": "ev_4468f0707bd3064243e9f57af474c4517ba6f5be0546a572ecdb310bb5f46ce5",
+      "subject": {
+        "name": "AIMP.Shared.dll",
+        "digest": {
+          "sha256": "1a61c2ed09a7edf9a7dee920a0c839af5a9cb9989eece7e69ff9b8c3a6d7f7b0"
+        },
+        "local_path": "C:\\Program Files\\AIMP\\AIMP.Shared.dll",
+        "format": "pe",
+        "architecture": "x86_64"
+      },
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": "12.1.4"
+      },
+      "analysis_profile": {
+        "provider": {
+          "id": "ghidra",
+          "name": "Ghidra",
+          "version": "12.1.4"
+        },
+        "parameters": {
+          "target_kind": "executable",
+          "target_format": "pe",
+          "executable_role": "shared-library",
+          "managed": false,
+          "native_aot_metadata": {
+            "contract_revision": "rtr-9.1-x64-pe-read-only-v3",
+            "source_bytes": 134217728,
+            "work_units": 67108864,
+            "working_memory_bytes": 67108864,
+            "report_bytes": 4194304
+          },
+          "architecture": "x86_64",
+          "available_architectures": [
+            "x86_64"
+          ],
+          "import_mode": "ephemeral-source-immutable",
+          "pdb_observations": "program-info-v1",
+          "annotation_policy": "atomic-function-entry-metadata-v1",
+          "load_image_observations": "source-mappings-entry-context-v2",
+          "function_body_evidence": "complete-inclusive-ranges-v1",
+          "function_references": "complete-body-and-entry-reference-manager-v2",
+          "call_relationship_coverage": "function-body-call-coverage-v5",
+          "function_dossier_coverage": "observed-facets-and-call-relationships-v1",
+          "string_inventory_evidence": "defined-data-coverage-v1",
+          "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+          "procedure_file_offset_resolution": "address-first-unique-target-source-mapping-v2",
+          "instruction_flow_evidence": "decoded-return-pcode-v1",
+          "instruction_references": "exact-address-incoming-v1",
+          "function_boundary_observations": "ghidra-function-boundary-limitations-v3",
+          "no_return_repair": "disabled-windows-p0",
+          "process_launch": "official-headless-script-v1",
+          "jump_table_evidence": "typed-case-default-blocks-v1",
+          "decompiler_jump_loads": true,
+          "loader": "auto-from-header",
+          "language_id": "auto-from-header",
+          "compiler_spec_id": "auto-default",
+          "analyzer_preset": "ghidra-default+disabled:Decompiler Switch Analysis",
+          "analysis_options": {
+            "disabled_analyzers": [
+              "Decompiler Switch Analysis"
+            ]
+          }
+        },
+        "digest": "84839a838f4194173b25345177b41901fe5541588472da6259f5017150bc568c"
+      },
+      "predicate_type": "rea.analysis",
+      "operation": "search_procedures",
+      "parameters": {
+        "pattern": "Waveform|WaveForm|WaveCache|Peak",
+        "mode": "regex",
+        "case_sensitive": false
+      },
+      "raw_result": [
+        {
+          "address": "EXTERNAL:0x2f8",
+          "value": "AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf"
+        },
+        {
+          "address": "0x40d480",
+          "value": "_ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv"
+        },
+        {
+          "address": "0x491db0",
+          "value": "AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf"
+        },
+        {
+          "address": "0x51ece0",
+          "value": "_ZN3Aso5Types18CreateWaveFormatExENS0_16TASOSampleFormatEii"
+        },
+        {
+          "address": "0x51ef60",
+          "value": "_ZN3Aso5Types16TASOStreamFormat10InitializeEP13tWAVEFORMATEX"
+        },
+        {
+          "address": "0x51f130",
+          "value": "_ZN3Aso5Types16TASOStreamFormat12ToWaveFormatEv"
+        },
+        {
+          "address": "0x51f570",
+          "value": "_ZN3Aso5Types21TWaveFormatExtensibleC1ENS0_16TASOSampleFormatEii"
+        },
+        {
+          "address": "0x53be50",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyserC3EPNS1_27TASOAutoCorrelationFunctionE"
+        },
+        {
+          "address": "0x53bf20",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser19CalculateMassCenterEii"
+        },
+        {
+          "address": "0x53bfa0",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser13CalculatePeakEv"
+        },
+        {
+          "address": "0x53c150",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindCenterEi"
+        },
+        {
+          "address": "0x53c250",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser20FindCrossingPositionEfii"
+        },
+        {
+          "address": "0x53c290",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindGroundEii"
+        },
+        {
+          "address": "0x53c3a0",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser7FindTopEi"
+        },
+        {
+          "address": "0x53cd00",
+          "value": "_ZN3Aso8Analysis7asoPeakERff"
+        },
+        {
+          "address": "0x59f130",
+          "value": "_ZN3Aso10Processors16TASOBiquadFilter18CalculatePeakingEQEffff"
+        },
+        {
+          "address": "0x5a0d30",
+          "value": "_ZN3Aso10Visualizer14TASOVisualizer18CalculateWavePeaksERN10Apivisuals15TAIMPVisualDataE"
+        },
+        {
+          "address": "0x5a0e50",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv"
+        },
+        {
+          "address": "0x5a0ec0",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb"
+        },
+        {
+          "address": "0x5a0f40",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectE"
+        },
+        {
+          "address": "0x5a1120",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectEb"
+        },
+        {
+          "address": "0x5a11c0",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv"
+        },
+        {
+          "address": "0x5cd3e0",
+          "value": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProviderv04IntfE"
+        },
+        {
+          "address": "0x5cd6f0",
+          "value": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi"
+        },
+        {
+          "address": "0x5cdbd0",
+          "value": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE"
+        },
+        {
+          "address": "0x5cde20",
+          "value": "_ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE"
+        },
+        {
+          "address": "0x5cde70",
+          "value": "_ZN3Aso8Analysis8Waveform12FinalizationEv"
+        },
+        {
+          "address": "0x5cde80",
+          "value": "_ZN3Aso8Analysis8Waveform14initializationEv"
+        },
+        {
+          "address": "0x5d27c0",
+          "value": "_ZN3Aso6Player5Radio6Stream16TASORemoteStream19SetWaveformProviderEN6System15DelphiInterfaceINS2_32IASORemoteStreamWaveformProviderEEE"
+        }
+      ],
+      "normalized_result": [
+        {
+          "address": "EXTERNAL:0x2f8",
+          "value": "AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf"
+        },
+        {
+          "address": "0x40d480",
+          "value": "_ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv"
+        },
+        {
+          "address": "0x491db0",
+          "value": "AIMP.RUNTIME.DLL::_ZN3Abl10Audiotypes27ReplayGainTrackPeakToStringEf"
+        },
+        {
+          "address": "0x51ece0",
+          "value": "_ZN3Aso5Types18CreateWaveFormatExENS0_16TASOSampleFormatEii"
+        },
+        {
+          "address": "0x51ef60",
+          "value": "_ZN3Aso5Types16TASOStreamFormat10InitializeEP13tWAVEFORMATEX"
+        },
+        {
+          "address": "0x51f130",
+          "value": "_ZN3Aso5Types16TASOStreamFormat12ToWaveFormatEv"
+        },
+        {
+          "address": "0x51f570",
+          "value": "_ZN3Aso5Types21TWaveFormatExtensibleC1ENS0_16TASOSampleFormatEii"
+        },
+        {
+          "address": "0x53be50",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyserC3EPNS1_27TASOAutoCorrelationFunctionE"
+        },
+        {
+          "address": "0x53bf20",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser19CalculateMassCenterEii"
+        },
+        {
+          "address": "0x53bfa0",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser13CalculatePeakEv"
+        },
+        {
+          "address": "0x53c150",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindCenterEi"
+        },
+        {
+          "address": "0x53c250",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser20FindCrossingPositionEfii"
+        },
+        {
+          "address": "0x53c290",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser10FindGroundEii"
+        },
+        {
+          "address": "0x53c3a0",
+          "value": "_ZN3Aso8Analysis3Bpm16TASOPeakAnalyser7FindTopEi"
+        },
+        {
+          "address": "0x53cd00",
+          "value": "_ZN3Aso8Analysis7asoPeakERff"
+        },
+        {
+          "address": "0x59f130",
+          "value": "_ZN3Aso10Processors16TASOBiquadFilter18CalculatePeakingEQEffff"
+        },
+        {
+          "address": "0x5a0d30",
+          "value": "_ZN3Aso10Visualizer14TASOVisualizer18CalculateWavePeaksERN10Apivisuals15TAIMPVisualDataE"
+        },
+        {
+          "address": "0x5a0e50",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv"
+        },
+        {
+          "address": "0x5a0ec0",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer12CreateRegionERKN6System5Types5TRectEb"
+        },
+        {
+          "address": "0x5a0f40",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectE"
+        },
+        {
+          "address": "0x5a1120",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer16CreateRegionDataERKN6System5Types5TRectEb"
+        },
+        {
+          "address": "0x5a11c0",
+          "value": "_ZN3Aso10Visualizer22TASOWaveformVisualizer5FlushEv"
+        },
+        {
+          "address": "0x5cd3e0",
+          "value": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProviderv04IntfE"
+        },
+        {
+          "address": "0x5cd6f0",
+          "value": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi"
+        },
+        {
+          "address": "0x5cdbd0",
+          "value": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE"
+        },
+        {
+          "address": "0x5cde20",
+          "value": "_ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE"
+        },
+        {
+          "address": "0x5cde70",
+          "value": "_ZN3Aso8Analysis8Waveform12FinalizationEv"
+        },
+        {
+          "address": "0x5cde80",
+          "value": "_ZN3Aso8Analysis8Waveform14initializationEv"
+        },
+        {
+          "address": "0x5d27c0",
+          "value": "_ZN3Aso6Player5Radio6Stream16TASORemoteStream19SetWaveformProviderEN6System15DelphiInterfaceINS2_32IASORemoteStreamWaveformProviderEEE"
+        }
+      ],
+      "confidence": "observed",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "Regex mode uses Java Pattern semantics. Matcher or compiler stack exhaustion returns a resource constraint without closing the session; literal mode avoids regex recursion and returns complete matching values.",
+        "Windows Ghidra P0 accepts native x86 and x86-64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically."
+      ],
+      "relationship_coverage": null,
+      "locations": [],
+      "evidence_links": []
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 4
+}

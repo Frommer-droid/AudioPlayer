@@ -1,0 +1,27 @@
+{
+  "result": {
+    "_meta": {
+      "provenance": {
+        "untrusted_content": true,
+        "source": "analysis_target"
+      }
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"result\":{\"path\":\"C:\\\\Program Files\\\\AIMP\\\\AIMP.exe\",\"format\":\"pe\",\"kind\":\"executable\",\"sha256\":\"a9133dfac5ae28fa3d8891422ffd5a5097cb19a838392a3cd67f3fb80dc83b4f\",\"architecture\":\"x86_64\"}}"
+      }
+    ],
+    "structuredContent": {
+      "result": {
+        "path": "C:\\Program Files\\AIMP\\AIMP.exe",
+        "format": "pe",
+        "kind": "executable",
+        "sha256": "a9133dfac5ae28fa3d8891422ffd5a5097cb19a838392a3cd67f3fb80dc83b4f",
+        "architecture": "x86_64"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 3
+}

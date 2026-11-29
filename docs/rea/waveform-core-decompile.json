@@ -1,0 +1,207 @@
+{
+  "result": {
+    "_meta": {
+      "provenance": {
+        "untrusted_content": true,
+        "source": "analysis_target"
+      }
+    },
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"evidence_id\":\"ev_e47aaa8efc5d7dbe2a1c0f505ae8e962fcf060f63ab0847152e44a03f8b30988\",\"subject\":{\"name\":\"AIMP.Shared.dll\",\"digest\":{\"sha256\":\"1a61c2ed09a7edf9a7dee920a0c839af5a9cb9989eece7e69ff9b8c3a6d7f7b0\"},\"local_path\":\"C:\\\\Program Files\\\\AIMP\\\\AIMP.Shared.dll\",\"format\":\"pe\",\"architecture\":\"x86_64\"},\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"analysis_profile\":{\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"parameters\":{\"upstream_analysis_profile\":{\"provider\":{\"id\":\"ghidra\",\"name\":\"Ghidra\",\"version\":\"12.1.4\"},\"parameters\":{\"target_kind\":\"executable\",\"target_format\":\"pe\",\"executable_role\":\"shared-library\",\"managed\":false,\"native_aot_metadata\":{\"contract_revision\":\"rtr-9.1-x64-pe-read-only-v3\",\"source_bytes\":134217728,\"work_units\":67108864,\"working_memory_bytes\":67108864,\"report_bytes\":4194304},\"architecture\":\"x86_64\",\"available_architectures\":[\"x86_64\"],\"import_mode\":\"ephemeral-source-immutable\",\"pdb_observations\":\"program-info-v1\",\"annotation_policy\":\"atomic-function-entry-metadata-v1\",\"load_image_observations\":\"source-mappings-entry-context-v2\",\"function_body_evidence\":\"complete-inclusive-ranges-v1\",\"function_references\":\"complete-body-and-entry-reference-manager-v2\",\"call_relationship_coverage\":\"function-body-call-coverage-v5\",\"function_dossier_coverage\":\"observed-facets-and-call-relationships-v1\",\"string_inventory_evidence\":\"defined-data-coverage-v1\",\"location_resolution\":\"explicit-address-exact-entry-symbol-first-v3\",\"procedure_file_offset_resolution\":\"address-first-unique-target-source-mapping-v2\",\"instruction_flow_evidence\":\"decoded-return-pcode-v1\",\"instruction_references\":\"exact-address-incoming-v1\",\"function_boundary_observations\":\"ghidra-function-boundary-limitations-v3\",\"no_return_repair\":\"disabled-windows-p0\",\"process_launch\":\"official-headless-script-v1\",\"jump_table_evidence\":\"typed-case-default-blocks-v1\",\"decompiler_jump_loads\":true,\"loader\":\"auto-from-header\",\"language_id\":\"auto-from-header\",\"compiler_spec_id\":\"auto-default\",\"analyzer_preset\":\"ghidra-default+disabled:Decompiler Switch Analysis\",\"analysis_options\":{\"disabled_analyzers\":[\"Decompiler Switch Analysis\"]}},\"digest\":\"84839a838f4194173b25345177b41901fe5541588472da6259f5017150bc568c\"},\"workflow_revision\":2},\"digest\":\"d2b974df9270edbf0001daed49fe137fd89061b16c20888c7dc84de3f2ec3378\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"batch_decompile\",\"parameters\":{\"addresses\":[\"0x5cd6f0\",\"0x5cdbd0\",\"0x5cde20\",\"0x5a0e50\",\"0x40d480\"]},\"raw_result\":null,\"normalized_result\":{\"items\":[{\"address\":\"0x5cd6f0\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x5cd6f0\",\"name\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\"},\"status\":\"ok\",\"pseudocode\":\"\\r\\nundefined4\\r\\n_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\\r\\n          (undefined8 param_1,longlong *param_2,longlong *param_3,longlong param_4,int param_5)\\r\\n\\r\\n{\\r\\n  char cVar1;\\r\\n  undefined2 uVar2;\\r\\n  undefined4 uVar3;\\r\\n  int iVar4;\\r\\n  undefined8 uVar5;\\r\\n  int iVar6;\\r\\n  float fVar7;\\r\\n  double dVar8;\\r\\n  longlong *local_res10;\\r\\n  longlong *local_res18;\\r\\n  longlong local_res20;\\r\\n  undefined1 auStack_e8 [40];\\r\\n  undefined1 *local_c0;\\r\\n  undefined4 local_b4;\\r\\n  double local_b0;\\r\\n  float local_a4;\\r\\n  float *local_a0;\\r\\n  undefined4 local_94;\\r\\n  double local_90;\\r\\n  float local_84;\\r\\n  float local_80;\\r\\n  int local_7c;\\r\\n  float *local_78;\\r\\n  int local_6c;\\r\\n  longlong *local_68;\\r\\n  undefined8 local_60 [2];\\r\\n  double local_50;\\r\\n  int local_48;\\r\\n  float local_44;\\r\\n  double local_40;\\r\\n  int local_34;\\r\\n  double local_30;\\r\\n  undefined4 local_24;\\r\\n  longlong *local_20 [2];\\r\\n  \\r\\n                    /* 0x1cd6f0  8502\\r\\n                       _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\\r\\n                        */\\r\\n  local_c0 = auStack_e8;\\r\\n  local_60[0] = 0;\\r\\n  local_res10 = param_2;\\r\\n  local_res18 = param_3;\\r\\n  local_res20 = param_4;\\r\\n  _ZN6System11_IntfAddRefENS_15DelphiInterfaceINS_10IInterfaceEEE(param_2);\\r\\n  _ZN6System11_IntfAddRefENS_15DelphiInterfaceINS_10IInterfaceEEE(local_res18);\\r\\n  local_24 = 0x80004005;\\r\\n  if (*(longlong *)PTR__ZN11Apiwrappers18FInternalConverterE_006671f8 == 0) {\\r\\n    if (local_res10 == (longlong *)0x0) {\\r\\n      _ZN6System8_UStrClrEPv(local_60);\\r\\n    }\\r\\n    else {\\r\\n      uVar5 = (**(code **)(*local_res10 + 0x20))(local_res10);\\r\\n      uVar3 = (**(code **)(*local_res10 + 0x28))(local_res10);\\r\\n      _ZN6System18_UStrFromPWCharLenERNS_13UnicodeStringEPwi(local_60,uVar5,uVar3);\\r\\n    }\\r\\n  }\\r\\n  else {\\r\\n    (**(code **)PTR__ZN11Apiwrappers18FInternalConverterE_006671f8)(local_60,local_res10);\\r\\n  }\\r\\n  cVar1 = _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\\r\\n                    (param_1,local_60[0],param_5,local_20);\\r\\n  if (cVar1 != '\\\\0') {\\r\\n    (**(code **)(*local_20[0] + 0x38))(local_20[0]);\\r\\n    local_30 = (double)_ZN3Aso10Datastream14TASODataStream11GetDurationEv(local_20[0]);\\r\\n    local_68 = local_20[0] + 3;\\r\\n    local_6c = *(int *)(local_20[0][0xe] + 0x28);\\r\\n    local_50 = 1.0 / ((double)(local_6c * *(int *)((longlong)local_20[0] + 0x19)) *\\r\\n                     *(double *)((longlong)local_20[0] + 0x29));\\r\\n    local_34 = 0;\\r\\n    iVar6 = param_5;\\r\\n    if (-1 < param_5 + -1) {\\r\\n      do {\\r\\n        iVar4 = (**(code **)(*local_res18 + 0x18))(local_res18);\\r\\n        if (iVar4 != 0) break;\\r\\n        local_40 = (local_30 * (double)local_34) / (double)param_5;\\r\\n        dVar8 = (double)_ZN3Aso10Datastream14TASODataStream11GetPositionEv(local_20[0]);\\r\\n        local_48 = _ZN6System6_RoundEe((local_40 - dVar8) * local_50);\\r\\n        if (local_48 < 5) {\\r\\n          for (; 0 < local_48; local_48 = local_48 + -1) {\\r\\n            *(undefined4 *)(local_20[0][0xe] + 0x2c) = 0;\\r\\n            (**(code **)(*local_20[0] + 0x38))(local_20[0]);\\r\\n          }\\r\\n        }\\r\\n        else {\\r\\n          _ZN3Aso10Datastream14TASODataStream11SetPositionEd(local_20[0],local_40);\\r\\n          _ZN3Aso4Data14TASODataSource5FlushEv(local_20[0]);\\r\\n          (**(code **)(*local_20[0] + 0x38))(local_20[0]);\\r\\n        }\\r\\n        local_78 = *(float **)(local_20[0][0xe] + 0x10);\\r\\n        local_7c = *(int *)(local_20[0][0xe] + 0x2c);\\r\\n        if (local_7c == 0) {\\r\\n          local_80 = 0.0;\\r\\n        }\\r\\n        else {\\r\\n          local_90 = 0.0;\\r\\n          local_a0 = local_78;\\r\\n          if (local_7c == 0) {\\r\\n            local_a4 = 0.0;\\r\\n          }\\r\\n          else {\\r\\n            local_b0 = 0.0;\\r\\n            local_b4 = 1;\\r\\n            iVar4 = local_7c;\\r\\n            if (0 < local_7c) {\\r\\n              do {\\r\\n                local_b0 = local_b0 + (double)*local_a0;\\r\\n                local_a0 = local_a0 + 1;\\r\\n                iVar4 = iVar4 + -1;\\r\\n              } while (iVar4 != 0);\\r\\n            }\\r\\n            local_a4 = (float)(local_b0 / (double)local_7c);\\r\\n          }\\r\\n          local_84 = local_a4;\\r\\n          local_94 = 1;\\r\\n          iVar4 = local_7c;\\r\\n          if (0 < local_7c) {\\r\\n            do {\\r\\n              local_90 = local_90 +\\r\\n                         ((double)*local_78 - (double)local_a4) *\\r\\n                         ((double)*local_78 - (double)local_a4);\\r\\n              local_78 = local_78 + 1;\\r\\n              iVar4 = iVar4 + -1;\\r\\n            } while (iVar4 != 0);\\r\\n          }\\r\\n          dVar8 = (double)_ZN6System4SqrtEd(local_90 / (double)local_7c);\\r\\n          local_80 = (float)dVar8;\\r\\n        }\\r\\n        local_44 = local_80;\\r\\n        fVar7 = (float)_ZN6System4Math3MinEff(local_80,0x3f800000);\\r\\n        uVar2 = _ZN3Acl8Fastcode9FastTruncEd((double)fVar7 * 65535.0);\\r\\n        *(undefined2 *)(local_res20 + 2 + (longlong)local_34 * 4) = uVar2;\\r\\n        *(undefined2 *)(local_res20 + (longlong)local_34 * 4) = uVar2;\\r\\n        local_34 = local_34 + 1;\\r\\n        iVar6 = iVar6 + -1;\\r\\n      } while (iVar6 != 0);\\r\\n    }\\r\\n    local_24 = 0;\\r\\n    _ZN6System7TObject4FreeEv(local_20[0]);\\r\\n  }\\r\\n  _ZN6System8_UStrClrEPv(local_60);\\r\\n  _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_res10);\\r\\n  _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_res18);\\r\\n  return local_24;\\r\\n}\\r\\n\\r\\n\"},{\"address\":\"0x5cdbd0\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x5cdbd0\",\"name\":\"_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\"},\"status\":\"ok\",\"pseudocode\":\"\\r\\nchar _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\\r\\n               (undefined8 *param_1,undefined8 param_2,int param_3,undefined8 *param_4)\\r\\n\\r\\n{\\r\\n  undefined8 uVar1;\\r\\n  undefined1 auStack_b8 [32];\\r\\n  undefined8 local_98;\\r\\n  longlong local_90;\\r\\n  undefined1 local_80 [32];\\r\\n  undefined1 *local_60;\\r\\n  longlong local_58;\\r\\n  undefined1 local_49 [13];\\r\\n  undefined4 local_3c;\\r\\n  double local_38;\\r\\n  double local_30;\\r\\n  longlong *local_28;\\r\\n  char local_19;\\r\\n  undefined8 local_18;\\r\\n  longlong local_10;\\r\\n  \\r\\n                    /* 0x1cdbd0  8501\\r\\n                       _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\\r\\n                        */\\r\\n  local_60 = auStack_b8;\\r\\n  local_28 = (longlong *)0x0;\\r\\n  local_18 = _ZN6System7TObjectC3Ev(&_ZTVN3Aso7Classes12TASOErrorLogE,1);\\r\\n  local_10 = _ZN3Aso8Decoders16TASOSourceParamsC3EPNS_7Classes12TASOErrorLogE\\r\\n                       (&_ZTVN3Aso8Decoders16TASOSourceParamsE,1,local_18);\\r\\n  _ZN3Aso8Decoders16TASOSourceParams11SetFileNameEN6System13UnicodeStringE(local_10,param_2);\\r\\n  *(undefined1 *)(local_10 + 0x2c) = 0;\\r\\n  uVar1 = _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_28);\\r\\n  local_19 = (**(code **)*param_1)(param_1,local_10,uVar1);\\r\\n  if (local_19 != '\\\\0') {\\r\\n    _ZN3Aso8Decoders15GetStreamFormatEN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\\r\\n              (local_49,local_28);\\r\\n    local_30 = (double)_ZN4Aimp11Filemanager12Virtualfiles19GetClippingDurationEN6System15DelphiInterfaceIN14Apifilemanager16IAIMPVirtualFileEEE\\r\\n                                 (*(undefined8 *)(local_10 + 0x38));\\r\\n    if (local_30 < 0.0) {\\r\\n      local_58 = (**(code **)(*local_28 + 0x40))(local_28);\\r\\n      local_30 = (double)local_58 * local_38;\\r\\n    }\\r\\n    _ZN3Aso5Types16TASOStreamFormatC1ENS0_16TASOSampleFormatEii(local_80,5,1,local_3c);\\r\\n    local_98 = _ZN6System4Math11EnsureRangeEeee\\r\\n                         (local_30 / (double)param_3,0x3f847ae147ae147b,0x3fd0000000000000);\\r\\n    local_90 = local_10;\\r\\n    uVar1 = _ZN3Aso10Datastream14TASODataStreamC3EN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEERKNS_5Types16TASOStreamFormatEdPNS_8Decoders16TASOSourceParamsE\\r\\n                      (&_ZTVN3Aso10Datastream14TASODataStreamE,1,local_28,local_80);\\r\\n    *param_4 = uVar1;\\r\\n  }\\r\\n  _ZN6System7TObject4FreeEv(local_10);\\r\\n  _ZN6System7TObject4FreeEv(local_18);\\r\\n  _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_28);\\r\\n  return local_19;\\r\\n}\\r\\n\\r\\n\"},{\"address\":\"0x5cde20\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x5cde20\",\"name\":\"_ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\"},\"status\":\"ok\",\"pseudocode\":\"\\r\\nbool _ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\\r\\n               (undefined8 param_1,undefined8 param_2,undefined8 *param_3)\\r\\n\\r\\n{\\r\\n  undefined8 uVar1;\\r\\n  undefined8 uVar2;\\r\\n  undefined4 uVar3;\\r\\n  int iVar4;\\r\\n  \\r\\n                    /* 0x1cde20  8500\\r\\n                       _ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\\r\\n                        */\\r\\n  *param_3 = 0;\\r\\n  uVar1 = _ZN3Aso8Decoders22SoundOutDecoderManagerEv();\\r\\n  uVar2 = _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(param_3);\\r\\n  uVar3 = _ZN3Aso8Decoders18TASODecoderManager22CreateDecoderForParamsEPNS0_16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\\r\\n                    (uVar1,param_2,uVar2);\\r\\n  iVar4 = _ZN3Acl5Utils6Common9SucceededEl(uVar3);\\r\\n  return iVar4 != 0;\\r\\n}\\r\\n\\r\\n\"},{\"address\":\"0x5a0e50\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x5a0e50\",\"name\":\"_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\"},\"status\":\"ok\",\"pseudocode\":\"\\r\\nvoid _ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv(longlong param_1)\\r\\n\\r\\n{\\r\\n  ushort *puVar1;\\r\\n  ushort uVar2;\\r\\n  ushort uVar3;\\r\\n  undefined2 uVar4;\\r\\n  int iVar5;\\r\\n  \\r\\n                    /* 0x1a0e50  7513  _ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\\r\\n                        */\\r\\n  *(undefined2 *)(param_1 + 0x5008) = 0;\\r\\n  iVar5 = 0;\\r\\n  do {\\r\\n    puVar1 = (ushort *)(param_1 + 8 + (longlong)iVar5 * 4);\\r\\n    uVar3 = puVar1[1];\\r\\n    uVar2 = *puVar1;\\r\\n    if (uVar3 < uVar2) {\\r\\n      uVar3 = uVar2;\\r\\n    }\\r\\n    uVar4 = _ZN6System4Math3MaxEii(uVar3,*(undefined2 *)(param_1 + 0x5008));\\r\\n    *(undefined2 *)(param_1 + 0x5008) = uVar4;\\r\\n    iVar5 = iVar5 + 1;\\r\\n  } while (iVar5 != 0x1400);\\r\\n  return;\\r\\n}\\r\\n\\r\\n\"},{\"address\":\"0x40d480\",\"procedure\":{\"status\":\"resolved\",\"address\":\"0x40d480\",\"name\":\"_ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv\"},\"status\":\"ok\",\"pseudocode\":\"\\r\\nushort _ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv(ushort *param_1)\\r\\n\\r\\n{\\r\\n  ushort uVar1;\\r\\n  \\r\\n                    /* 0xd480  169  _ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv */\\r\\n  uVar1 = param_1[1];\\r\\n  if (param_1[1] < *param_1) {\\r\\n    uVar1 = *param_1;\\r\\n  }\\r\\n  return uVar1;\\r\\n}\\r\\n\\r\\n\"}],\"total\":5,\"succeeded\":5,\"failed\":0},\"confidence\":\"derived\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Derived by an REA composed workflow.\",\"Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.\",\"Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.\",\"External functions and functions without an analyzable body return null; other decompiler failures remain explicit.\",\"External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.\",\"Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.\",\"The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.\",\"The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.\",\"The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.\",\"Windows Ghidra P0 accepts native x86 and x86-64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.\",\"Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"address\",\"address\":\"0x5cd6f0\"},{\"kind\":\"address\",\"address\":\"0x5cdbd0\"},{\"kind\":\"address\",\"address\":\"0x5cde20\"},{\"kind\":\"address\",\"address\":\"0x5a0e50\"},{\"kind\":\"address\",\"address\":\"0x40d480\"}],\"evidence_links\":[]}"
+      }
+    ],
+    "structuredContent": {
+      "evidence_id": "ev_e47aaa8efc5d7dbe2a1c0f505ae8e962fcf060f63ab0847152e44a03f8b30988",
+      "subject": {
+        "name": "AIMP.Shared.dll",
+        "digest": {
+          "sha256": "1a61c2ed09a7edf9a7dee920a0c839af5a9cb9989eece7e69ff9b8c3a6d7f7b0"
+        },
+        "local_path": "C:\\Program Files\\AIMP\\AIMP.Shared.dll",
+        "format": "pe",
+        "architecture": "x86_64"
+      },
+      "provider": {
+        "id": "rea-workflow",
+        "name": "REA composed investigation workflow",
+        "version": "1"
+      },
+      "analysis_profile": {
+        "provider": {
+          "id": "rea-workflow",
+          "name": "REA composed investigation workflow",
+          "version": "1"
+        },
+        "parameters": {
+          "upstream_analysis_profile": {
+            "provider": {
+              "id": "ghidra",
+              "name": "Ghidra",
+              "version": "12.1.4"
+            },
+            "parameters": {
+              "target_kind": "executable",
+              "target_format": "pe",
+              "executable_role": "shared-library",
+              "managed": false,
+              "native_aot_metadata": {
+                "contract_revision": "rtr-9.1-x64-pe-read-only-v3",
+                "source_bytes": 134217728,
+                "work_units": 67108864,
+                "working_memory_bytes": 67108864,
+                "report_bytes": 4194304
+              },
+              "architecture": "x86_64",
+              "available_architectures": [
+                "x86_64"
+              ],
+              "import_mode": "ephemeral-source-immutable",
+              "pdb_observations": "program-info-v1",
+              "annotation_policy": "atomic-function-entry-metadata-v1",
+              "load_image_observations": "source-mappings-entry-context-v2",
+              "function_body_evidence": "complete-inclusive-ranges-v1",
+              "function_references": "complete-body-and-entry-reference-manager-v2",
+              "call_relationship_coverage": "function-body-call-coverage-v5",
+              "function_dossier_coverage": "observed-facets-and-call-relationships-v1",
+              "string_inventory_evidence": "defined-data-coverage-v1",
+              "location_resolution": "explicit-address-exact-entry-symbol-first-v3",
+              "procedure_file_offset_resolution": "address-first-unique-target-source-mapping-v2",
+              "instruction_flow_evidence": "decoded-return-pcode-v1",
+              "instruction_references": "exact-address-incoming-v1",
+              "function_boundary_observations": "ghidra-function-boundary-limitations-v3",
+              "no_return_repair": "disabled-windows-p0",
+              "process_launch": "official-headless-script-v1",
+              "jump_table_evidence": "typed-case-default-blocks-v1",
+              "decompiler_jump_loads": true,
+              "loader": "auto-from-header",
+              "language_id": "auto-from-header",
+              "compiler_spec_id": "auto-default",
+              "analyzer_preset": "ghidra-default+disabled:Decompiler Switch Analysis",
+              "analysis_options": {
+                "disabled_analyzers": [
+                  "Decompiler Switch Analysis"
+                ]
+              }
+            },
+            "digest": "84839a838f4194173b25345177b41901fe5541588472da6259f5017150bc568c"
+          },
+          "workflow_revision": 2
+        },
+        "digest": "d2b974df9270edbf0001daed49fe137fd89061b16c20888c7dc84de3f2ec3378"
+      },
+      "predicate_type": "rea.analysis",
+      "operation": "batch_decompile",
+      "parameters": {
+        "addresses": [
+          "0x5cd6f0",
+          "0x5cdbd0",
+          "0x5cde20",
+          "0x5a0e50",
+          "0x40d480"
+        ]
+      },
+      "raw_result": null,
+      "normalized_result": {
+        "items": [
+          {
+            "address": "0x5cd6f0",
+            "procedure": {
+              "status": "resolved",
+              "address": "0x5cd6f0",
+              "name": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi"
+            },
+            "status": "ok",
+            "pseudocode": "\r\nundefined4\r\n_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\r\n          (undefined8 param_1,longlong *param_2,longlong *param_3,longlong param_4,int param_5)\r\n\r\n{\r\n  char cVar1;\r\n  undefined2 uVar2;\r\n  undefined4 uVar3;\r\n  int iVar4;\r\n  undefined8 uVar5;\r\n  int iVar6;\r\n  float fVar7;\r\n  double dVar8;\r\n  longlong *local_res10;\r\n  longlong *local_res18;\r\n  longlong local_res20;\r\n  undefined1 auStack_e8 [40];\r\n  undefined1 *local_c0;\r\n  undefined4 local_b4;\r\n  double local_b0;\r\n  float local_a4;\r\n  float *local_a0;\r\n  undefined4 local_94;\r\n  double local_90;\r\n  float local_84;\r\n  float local_80;\r\n  int local_7c;\r\n  float *local_78;\r\n  int local_6c;\r\n  longlong *local_68;\r\n  undefined8 local_60 [2];\r\n  double local_50;\r\n  int local_48;\r\n  float local_44;\r\n  double local_40;\r\n  int local_34;\r\n  double local_30;\r\n  undefined4 local_24;\r\n  longlong *local_20 [2];\r\n  \r\n                    /* 0x1cd6f0  8502\r\n                       _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider9CalculateEN6System15DelphiInterfaceIN10Apiobjects11IAIMPStringEEENS4_IN12Apithreading14IAIMPTaskOwnerEEEPNS3_11StaticArrayIN9Apiplayer21TAIMPWaveformPeakInfoELi1EEEi\r\n                        */\r\n  local_c0 = auStack_e8;\r\n  local_60[0] = 0;\r\n  local_res10 = param_2;\r\n  local_res18 = param_3;\r\n  local_res20 = param_4;\r\n  _ZN6System11_IntfAddRefENS_15DelphiInterfaceINS_10IInterfaceEEE(param_2);\r\n  _ZN6System11_IntfAddRefENS_15DelphiInterfaceINS_10IInterfaceEEE(local_res18);\r\n  local_24 = 0x80004005;\r\n  if (*(longlong *)PTR__ZN11Apiwrappers18FInternalConverterE_006671f8 == 0) {\r\n    if (local_res10 == (longlong *)0x0) {\r\n      _ZN6System8_UStrClrEPv(local_60);\r\n    }\r\n    else {\r\n      uVar5 = (**(code **)(*local_res10 + 0x20))(local_res10);\r\n      uVar3 = (**(code **)(*local_res10 + 0x28))(local_res10);\r\n      _ZN6System18_UStrFromPWCharLenERNS_13UnicodeStringEPwi(local_60,uVar5,uVar3);\r\n    }\r\n  }\r\n  else {\r\n    (**(code **)PTR__ZN11Apiwrappers18FInternalConverterE_006671f8)(local_60,local_res10);\r\n  }\r\n  cVar1 = _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\r\n                    (param_1,local_60[0],param_5,local_20);\r\n  if (cVar1 != '\\0') {\r\n    (**(code **)(*local_20[0] + 0x38))(local_20[0]);\r\n    local_30 = (double)_ZN3Aso10Datastream14TASODataStream11GetDurationEv(local_20[0]);\r\n    local_68 = local_20[0] + 3;\r\n    local_6c = *(int *)(local_20[0][0xe] + 0x28);\r\n    local_50 = 1.0 / ((double)(local_6c * *(int *)((longlong)local_20[0] + 0x19)) *\r\n                     *(double *)((longlong)local_20[0] + 0x29));\r\n    local_34 = 0;\r\n    iVar6 = param_5;\r\n    if (-1 < param_5 + -1) {\r\n      do {\r\n        iVar4 = (**(code **)(*local_res18 + 0x18))(local_res18);\r\n        if (iVar4 != 0) break;\r\n        local_40 = (local_30 * (double)local_34) / (double)param_5;\r\n        dVar8 = (double)_ZN3Aso10Datastream14TASODataStream11GetPositionEv(local_20[0]);\r\n        local_48 = _ZN6System6_RoundEe((local_40 - dVar8) * local_50);\r\n        if (local_48 < 5) {\r\n          for (; 0 < local_48; local_48 = local_48 + -1) {\r\n            *(undefined4 *)(local_20[0][0xe] + 0x2c) = 0;\r\n            (**(code **)(*local_20[0] + 0x38))(local_20[0]);\r\n          }\r\n        }\r\n        else {\r\n          _ZN3Aso10Datastream14TASODataStream11SetPositionEd(local_20[0],local_40);\r\n          _ZN3Aso4Data14TASODataSource5FlushEv(local_20[0]);\r\n          (**(code **)(*local_20[0] + 0x38))(local_20[0]);\r\n        }\r\n        local_78 = *(float **)(local_20[0][0xe] + 0x10);\r\n        local_7c = *(int *)(local_20[0][0xe] + 0x2c);\r\n        if (local_7c == 0) {\r\n          local_80 = 0.0;\r\n        }\r\n        else {\r\n          local_90 = 0.0;\r\n          local_a0 = local_78;\r\n          if (local_7c == 0) {\r\n            local_a4 = 0.0;\r\n          }\r\n          else {\r\n            local_b0 = 0.0;\r\n            local_b4 = 1;\r\n            iVar4 = local_7c;\r\n            if (0 < local_7c) {\r\n              do {\r\n                local_b0 = local_b0 + (double)*local_a0;\r\n                local_a0 = local_a0 + 1;\r\n                iVar4 = iVar4 + -1;\r\n              } while (iVar4 != 0);\r\n            }\r\n            local_a4 = (float)(local_b0 / (double)local_7c);\r\n          }\r\n          local_84 = local_a4;\r\n          local_94 = 1;\r\n          iVar4 = local_7c;\r\n          if (0 < local_7c) {\r\n            do {\r\n              local_90 = local_90 +\r\n                         ((double)*local_78 - (double)local_a4) *\r\n                         ((double)*local_78 - (double)local_a4);\r\n              local_78 = local_78 + 1;\r\n              iVar4 = iVar4 + -1;\r\n            } while (iVar4 != 0);\r\n          }\r\n          dVar8 = (double)_ZN6System4SqrtEd(local_90 / (double)local_7c);\r\n          local_80 = (float)dVar8;\r\n        }\r\n        local_44 = local_80;\r\n        fVar7 = (float)_ZN6System4Math3MinEff(local_80,0x3f800000);\r\n        uVar2 = _ZN3Acl8Fastcode9FastTruncEd((double)fVar7 * 65535.0);\r\n        *(undefined2 *)(local_res20 + 2 + (longlong)local_34 * 4) = uVar2;\r\n        *(undefined2 *)(local_res20 + (longlong)local_34 * 4) = uVar2;\r\n        local_34 = local_34 + 1;\r\n        iVar6 = iVar6 + -1;\r\n      } while (iVar6 != 0);\r\n    }\r\n    local_24 = 0;\r\n    _ZN6System7TObject4FreeEv(local_20[0]);\r\n  }\r\n  _ZN6System8_UStrClrEPv(local_60);\r\n  _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_res10);\r\n  _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_res18);\r\n  return local_24;\r\n}\r\n\r\n"
+          },
+          {
+            "address": "0x5cdbd0",
+            "procedure": {
+              "status": "resolved",
+              "address": "0x5cdbd0",
+              "name": "_ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE"
+            },
+            "status": "ok",
+            "pseudocode": "\r\nchar _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\r\n               (undefined8 *param_1,undefined8 param_2,int param_3,undefined8 *param_4)\r\n\r\n{\r\n  undefined8 uVar1;\r\n  undefined1 auStack_b8 [32];\r\n  undefined8 local_98;\r\n  longlong local_90;\r\n  undefined1 local_80 [32];\r\n  undefined1 *local_60;\r\n  longlong local_58;\r\n  undefined1 local_49 [13];\r\n  undefined4 local_3c;\r\n  double local_38;\r\n  double local_30;\r\n  longlong *local_28;\r\n  char local_19;\r\n  undefined8 local_18;\r\n  longlong local_10;\r\n  \r\n                    /* 0x1cdbd0  8501\r\n                       _ZN3Aso8Analysis8Waveform26TASOCustomWaveformProvider16CreateDataStreamEN6System13UnicodeStringEiRPNS_10Datastream14TASODataStreamE\r\n                        */\r\n  local_60 = auStack_b8;\r\n  local_28 = (longlong *)0x0;\r\n  local_18 = _ZN6System7TObjectC3Ev(&_ZTVN3Aso7Classes12TASOErrorLogE,1);\r\n  local_10 = _ZN3Aso8Decoders16TASOSourceParamsC3EPNS_7Classes12TASOErrorLogE\r\n                       (&_ZTVN3Aso8Decoders16TASOSourceParamsE,1,local_18);\r\n  _ZN3Aso8Decoders16TASOSourceParams11SetFileNameEN6System13UnicodeStringE(local_10,param_2);\r\n  *(undefined1 *)(local_10 + 0x2c) = 0;\r\n  uVar1 = _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_28);\r\n  local_19 = (**(code **)*param_1)(param_1,local_10,uVar1);\r\n  if (local_19 != '\\0') {\r\n    _ZN3Aso8Decoders15GetStreamFormatEN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\r\n              (local_49,local_28);\r\n    local_30 = (double)_ZN4Aimp11Filemanager12Virtualfiles19GetClippingDurationEN6System15DelphiInterfaceIN14Apifilemanager16IAIMPVirtualFileEEE\r\n                                 (*(undefined8 *)(local_10 + 0x38));\r\n    if (local_30 < 0.0) {\r\n      local_58 = (**(code **)(*local_28 + 0x40))(local_28);\r\n      local_30 = (double)local_58 * local_38;\r\n    }\r\n    _ZN3Aso5Types16TASOStreamFormatC1ENS0_16TASOSampleFormatEii(local_80,5,1,local_3c);\r\n    local_98 = _ZN6System4Math11EnsureRangeEeee\r\n                         (local_30 / (double)param_3,0x3f847ae147ae147b,0x3fd0000000000000);\r\n    local_90 = local_10;\r\n    uVar1 = _ZN3Aso10Datastream14TASODataStreamC3EN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEERKNS_5Types16TASOStreamFormatEdPNS_8Decoders16TASOSourceParamsE\r\n                      (&_ZTVN3Aso10Datastream14TASODataStreamE,1,local_28,local_80);\r\n    *param_4 = uVar1;\r\n  }\r\n  _ZN6System7TObject4FreeEv(local_10);\r\n  _ZN6System7TObject4FreeEv(local_18);\r\n  _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(&local_28);\r\n  return local_19;\r\n}\r\n\r\n"
+          },
+          {
+            "address": "0x5cde20",
+            "procedure": {
+              "status": "resolved",
+              "address": "0x5cde20",
+              "name": "_ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE"
+            },
+            "status": "ok",
+            "pseudocode": "\r\nbool _ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\r\n               (undefined8 param_1,undefined8 param_2,undefined8 *param_3)\r\n\r\n{\r\n  undefined8 uVar1;\r\n  undefined8 uVar2;\r\n  undefined4 uVar3;\r\n  int iVar4;\r\n  \r\n                    /* 0x1cde20  8500\r\n                       _ZN3Aso8Analysis8Waveform20TASOWaveformProvider13CreateDecoderEPNS_8Decoders16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\r\n                        */\r\n  *param_3 = 0;\r\n  uVar1 = _ZN3Aso8Decoders22SoundOutDecoderManagerEv();\r\n  uVar2 = _ZN6System10_IntfClearERNS_15DelphiInterfaceINS_10IInterfaceEEE(param_3);\r\n  uVar3 = _ZN3Aso8Decoders18TASODecoderManager22CreateDecoderForParamsEPNS0_16TASOSourceParamsERN6System15DelphiInterfaceIN11Apidecoders17IAIMPAudioDecoderEEE\r\n                    (uVar1,param_2,uVar2);\r\n  iVar4 = _ZN3Acl5Utils6Common9SucceededEl(uVar3);\r\n  return iVar4 != 0;\r\n}\r\n\r\n"
+          },
+          {
+            "address": "0x5a0e50",
+            "procedure": {
+              "status": "resolved",
+              "address": "0x5a0e50",
+              "name": "_ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv"
+            },
+            "status": "ok",
+            "pseudocode": "\r\nvoid _ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv(longlong param_1)\r\n\r\n{\r\n  ushort *puVar1;\r\n  ushort uVar2;\r\n  ushort uVar3;\r\n  undefined2 uVar4;\r\n  int iVar5;\r\n  \r\n                    /* 0x1a0e50  7513  _ZN3Aso10Visualizer22TASOWaveformVisualizer14CalculateRangeEv\r\n                        */\r\n  *(undefined2 *)(param_1 + 0x5008) = 0;\r\n  iVar5 = 0;\r\n  do {\r\n    puVar1 = (ushort *)(param_1 + 8 + (longlong)iVar5 * 4);\r\n    uVar3 = puVar1[1];\r\n    uVar2 = *puVar1;\r\n    if (uVar3 < uVar2) {\r\n      uVar3 = uVar2;\r\n    }\r\n    uVar4 = _ZN6System4Math3MaxEii(uVar3,*(undefined2 *)(param_1 + 0x5008));\r\n    *(undefined2 *)(param_1 + 0x5008) = uVar4;\r\n    iVar5 = iVar5 + 1;\r\n  } while (iVar5 != 0x1400);\r\n  return;\r\n}\r\n\r\n"
+          },
+          {
+            "address": "0x40d480",
+            "procedure": {
+              "status": "resolved",
+              "address": "0x40d480",
+              "name": "_ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv"
+            },
+            "status": "ok",
+            "pseudocode": "\r\nushort _ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv(ushort *param_1)\r\n\r\n{\r\n  ushort uVar1;\r\n  \r\n                    /* 0xd480  169  _ZN9Apiplayer21TAIMPWaveformPeakInfo3MaxEv */\r\n  uVar1 = param_1[1];\r\n  if (param_1[1] < *param_1) {\r\n    uVar1 = *param_1;\r\n  }\r\n  return uVar1;\r\n}\r\n\r\n"
+          }
+        ],
+        "total": 5,
+        "succeeded": 5,
+        "failed": 0
+      },
+      "confidence": "derived",
+      "authority": "shipped-artifact",
+      "environment": null,
+      "limitations": [
+        "Derived by an REA composed workflow.",
+        "Cancelling an active Ghidra request terminates its ephemeral database and discards session annotations. The selected target remains open; the next provider query imports the original artifact again.",
+        "Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.",
+        "External functions and functions without an analyzable body return null; other decompiler failures remain explicit.",
+        "External functions and local thunks are distinct; procedure metadata identifies both and preserves a thunk target when Ghidra resolves one.",
+        "Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.",
+        "The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.",
+        "The imported Program and temporary project are ephemeral and deleted on close. Annotation operations edit session database metadata; original executable bytes are never written.",
+        "The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.",
+        "Windows Ghidra P0 accepts native x86 and x86-64 PE applications and DLLs, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.",
+        "Windows sessions require the matching packaged Windows x64 native addon, local NTFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically."
+      ],
+      "relationship_coverage": null,
+      "locations": [
+        {
+          "kind": "address",
+          "address": "0x5cd6f0"
+        },
+        {
+          "kind": "address",
+          "address": "0x5cdbd0"
+        },
+        {
+          "kind": "address",
+          "address": "0x5cde20"
+        },
+        {
+          "kind": "address",
+          "address": "0x5a0e50"
+        },
+        {
+          "kind": "address",
+          "address": "0x40d480"
+        }
+      ],
+      "evidence_links": []
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 6
+}
